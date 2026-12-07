@@ -1,0 +1,42 @@
+[
+  {
+    "key": "aboutPortraitPath",
+    "value": "/uploads/biography/a58e1c1027e64f75a8f444d2c829b858.jpg"
+  },
+  {
+    "key": "heroBackgroundPath",
+    "value": "/assets/backgrounds/main-background.png"
+  },
+  {
+    "key": "heroImagePath",
+    "value": "/uploads/homepage/17a4595f76ae41f38e07cc3833c3dfc1.png"
+  },
+  {
+    "key": "homeFeaturedBookMockupPath1",
+    "value": "/uploads/homepage/f166a4f077214c6589ffc951771455c1.png"
+  },
+  {
+    "key": "homeFeaturedBookMockupPath2",
+    "value": "/assets/mockups/hp-ekspozite-me-enderra.png"
+  },
+  {
+    "key": "homeFeaturedBookMockupPath3",
+    "value": "/assets/mockups/hp-rivali-adamit.png"
+  },
+  {
+    "key": "homeFeaturedBookMockupPath4",
+    "value": "/assets/mockups/hp-flirt.png"
+  },
+  {
+    "key": "quoteParallaxPath",
+    "value": "/uploads/homepage/064a7d32e48641ab9371787a68f27ec1.jpg"
+  },
+  {
+    "key": "siteFooter",
+    "value": "{\"logoPath\":\"\",\"navigation\":[{\"labelKey\":\"nav.home\",\"to\":\"/\"},{\"labelKey\":\"nav.about\",\"to\":\"/about\",\"labelSq\":\"Rreth Autorit\"},{\"labelKey\":\"nav.interviews\",\"to\":\"/news?filter=Interview\"},{\"labelKey\":\"nav.news\",\"to\":\"/news\"},{\"labelKey\":\"nav.gallery\",\"to\":\"/gallery\"}],\"work\":[{\"labelKey\":\"nav.books\",\"to\":\"/books\"},{\"labelKey\":\"nav.poetry\",\"to\":\"/poetry\"},{\"labelKey\":\"nav.poetryHouse\",\"to\":\"/poetry-house\",\"labelSq\":\"Shtëpia e Poezisë\"},{\"labelKey\":\"nav.awards\",\"to\":\"/awards\",\"labelSq\":\"Çmimet\"}],\"social\":[{\"id\":1,\"label\":\"Lulzim Tafa\",\"url\":\"https://en.wikipedia.org/wiki/Lulzim_Tafa\",\"iconPath\":\"website\",\"displayOrder\":0},{\"id\":2,\"label\":\"lulzim.tafa\",\"url\":\"https://www.facebook.com/lulzim.tafa/\",\"iconPath\":\"facebook\",\"displayOrder\":1},{\"id\":3,\"label\":\"lulzimtafa.official\",\"url\":\"https://www.instagram.com/lulzimtafa.official/\",\"iconPath\":\"instagram\",\"displayOrder\":2},{\"id\":4,\"label\":\"Lulzim Tafa\",\"url\":\"https://linkedin.com/in/lulzim-tafa-a5b4362b7\",\"iconPath\":\"linkedin\",\"displayOrder\":3}]}"
+  },
+  {
+    "key": "siteNavigation",
+    "value": "{\"logoPath\":\"\",\"links\":[{\"labelKey\":\"nav.home\",\"to\":\"/\"},{\"labelKey\":\"nav.about\",\"to\":\"/about\",\"children\":[{\"labelKey\":\"nav.biography\",\"to\":\"/about#biography\"},{\"labelKey\":\"nav.othersAbout\",\"to\":\"/testimonials\"}],\"labelSq\":\"Rreth Autorit\"},{\"labelKey\":\"nav.books\",\"to\":\"/books\"},{\"labelKey\":\"nav.poetry\",\"to\":\"/poetry\",\"children\":[{\"labelKey\":\"nav.writtenPoetry\",\"to\":\"/poetry\"},{\"labelKey\":\"nav.videoPoetry\",\"to\":\"/poetry/video\"}]},{\"labelKey\":\"nav.poetryHouse\",\"to\":\"/poetry-house\",\"labelSq\":\"Shtëpia e Poezisë\"},{\"labelKey\":\"nav.newsInterviews\",\"to\":\"/news\",\"labelSq\":\"Lajme dhe Intervista\"},{\"labelKey\":\"nav.gallery\",\"to\":\"/gallery\"},{\"labelKey\":\"nav.awards\",\"to\":\"/awards\",\"labelSq\":\"Çmimet\"}]}"
+  }
+]

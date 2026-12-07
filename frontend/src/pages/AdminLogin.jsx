@@ -1,9 +1,8 @@
+import { API_BASE } from '../data/cmsTransport.js';
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import adminLogo from '../assets/logo/logo_landscape.png';
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL
-  || (['5173', '5174'].includes(window.location.port) ? `${window.location.protocol}//${window.location.hostname}:5000` : '');
 
 export default function AdminLogin() {
   const navigate = useNavigate();

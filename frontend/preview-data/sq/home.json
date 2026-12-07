@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "pageKey": "home",
+    "sectionKey": "hero",
+    "displayOrder": 10,
+    "isActive": true,
+    "title": "Poezia, studimet shkencore dhe gjuha e përjetshme e kujtesës",
+    "subtitle": null,
+    "content": "Mirë se vini në faqen zyrtare të Lulzim Tafës, kushtuar krijimtarisë së tij letrare, veprimtarisë akademike dhe jetës publike.",
+    "extraJson": null
+  }
+]

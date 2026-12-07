@@ -4,7 +4,7 @@ import { Link } from '../components/LocalizedLink.jsx';
 import { cms, resolveMediaUrl, useCmsData } from '../data/api.js';
 import { useLanguage } from '../i18n/LanguageContext.jsx';
 import { localizePublicPath } from '../i18n/localizedRoutes.js';
-import { slugify } from '../utils/slugify.js';
+import { getNewsRouteSlug, slugify } from '../utils/slugify.js';
 
 function getImage(path) {
   if (!path) return null;
@@ -66,6 +66,14 @@ function normalizeArticleHtml(value) {
   template.content.querySelectorAll('a[href]').forEach((link) => {
     link.setAttribute('target', '_blank');
     link.setAttribute('rel', 'noopener noreferrer');
+  });
+  template.content.querySelectorAll('img[src], video[src], video[poster], source[src]').forEach((media) => {
+    for (const attribute of ['src', 'poster']) {
+      const path = media.getAttribute(attribute);
+      if (path?.startsWith('/uploads/') || path?.startsWith('/assets/')) {
+        media.setAttribute(attribute, resolveMediaUrl(path));
+      }
+    }
   });
   return template.innerHTML;
 }
@@ -173,7 +181,7 @@ export default function NewsDetails() {
 
   useEffect(() => {
     if (!item) return;
-    const canonicalSlug = language === 'sq' ? slugify(item.title) || item.slug : item.slug;
+    const canonicalSlug = getNewsRouteSlug(item, language);
     if (slug !== canonicalSlug) {
       const path = localizePublicPath('/news/' + canonicalSlug, language);
       navigate(path + location.search + location.hash, { replace: true, state: location.state });

@@ -1,3 +1,4 @@
+import { API_BASE, isPreview } from './data/cmsTransport.js';
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { Component, lazy, Suspense, useEffect, useState } from 'react';
 import Layout from './components/Layout.jsx';
@@ -19,8 +20,6 @@ import AdminLogin from './pages/AdminLogin.jsx';
 import { LanguageProvider } from './i18n/LanguageContext.jsx';
 import { getLanguageFromPath, localizePublicPath } from './i18n/localizedRoutes.js';
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL
-  || (['5173', '5174'].includes(window.location.port) ? `${window.location.protocol}//${window.location.hostname}:5000` : '');
 const Admin = lazy(() => import('./pages/Admin.jsx'));
 
 class AdminErrorBoundary extends Component {
@@ -180,10 +179,10 @@ export default function App() {
     <LanguageProvider>
       <ScrollToTop />
       <Routes>
-        <Route path="/admin-login" element={<AdminLogin />} />
+        <Route path="/admin-login" element={isPreview ? <Navigate to="/" replace /> : <AdminLogin />} />
         <Route path="/en/admin-login" element={<AdminLoginRedirect />} />
         <Route path="/sq/admin-login" element={<AdminLoginRedirect />} />
-        <Route path="/admin" element={<ProtectedAdminRoute />} />
+        <Route path="/admin" element={isPreview ? <Navigate to="/" replace /> : <ProtectedAdminRoute />} />
         <Route path="/sq/*" element={<CanonicalPublicLayout />} />
         <Route path="/en" element={<CanonicalPublicLayout />}>{publicRoutes()}</Route>
         <Route path="/" element={<CanonicalPublicLayout />}>{publicRoutes()}</Route>

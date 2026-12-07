@@ -3,7 +3,7 @@ import { Link } from './LocalizedLink.jsx';
 import { resolveMediaUrl } from '../data/api.js';
 import { getListMemoryKey, rememberListScroll } from '../utils/scrollMemory.js';
 import { useLanguage } from '../i18n/LanguageContext.jsx';
-import { slugify } from '../utils/slugify.js';
+import { getNewsRouteSlug } from '../utils/slugify.js';
 
 function getNewsImage(path) {
   if (!path) return null;
@@ -55,7 +55,7 @@ export default function NewsCard({ item }) {
   return (
     <Link
       className="news-card"
-      to={`/news/${language === 'sq' ? slugify(item.title) || item.slug : item.slug}`}
+      to={`/news/${getNewsRouteSlug(item, language)}`}
       state={{ from: `${location.pathname}${location.search}` }}
       onClick={() => rememberListScroll(listMemoryKey)}
     >

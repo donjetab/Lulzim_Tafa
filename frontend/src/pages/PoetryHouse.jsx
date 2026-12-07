@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { Link } from '../components/LocalizedLink.jsx';
-import { slugify } from '../utils/slugify.js';
+import { getNewsRouteSlug } from '../utils/slugify.js';
 import { cms, fallbackData, getYouTubeThumbnailUrl, resolveMediaUrl, useCmsData } from '../data/api.js';
 import { useLanguage } from '../i18n/LanguageContext.jsx';
 import poetryHouseSign from '../assets/poetry-house/poetry_house.jpg';
@@ -112,7 +112,7 @@ function HouseReport({ report, language, label, lead = false }) {
           : !report.isExternal && report.slug && (
             <Link
               className="house-text-link"
-              to={`/news/${language === 'sq' ? slugify(report.title) || report.slug : report.slug}`}
+              to={`/news/${getNewsRouteSlug(report, language)}`}
               state={{ from: `${pathname}${search}` }}
             >
               {linkContent}

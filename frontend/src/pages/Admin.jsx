@@ -1,3 +1,4 @@
+import { API_BASE } from '../data/cmsTransport.js';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { languageOptions, translationGroups } from '../i18n/LanguageContext.jsx';
@@ -11,8 +12,6 @@ import { isExternalSiteLink, isInternalSiteLink, notifySiteChromeUpdated, readSi
 import { getBiographyChapters, getBiographyHeader, readBiographyDetails } from '../data/aboutBiography.js';
 import '../styles/admin-workspace.css';
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL
-  || (['5173', '5174'].includes(window.location.port) ? `${window.location.protocol}//${window.location.hostname}:5000` : '');
 const APP_BASE = import.meta.env.BASE_URL || '/';
 
 const homepageDefaults = {

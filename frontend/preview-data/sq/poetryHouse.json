@@ -1,0 +1,46 @@
+[
+  {
+    "id": 6,
+    "pageKey": "poetry-house",
+    "sectionKey": "hero",
+    "displayOrder": 0,
+    "isActive": true,
+    "title": "Teatri i Poezisë",
+    "subtitle": "Teatër dhe librari",
+    "content": "E themeluar nga poeti Lulzim Tafa në Prishtinë, Shtëpia e Poezisë është një hapësirë kushtuar poezisë, interpretimit artistik dhe takimeve letrare. Një vend ku poezia takohet me publikun.",
+    "extraJson": "{\"eyebrow\":\"SHTËPIA E POEZISË · PRISHTINË\",\"ctaLabel\":\"Lexoni më shumë\",\"location\":\"Prishtinë\",\"founder\":\"Lulzim Tafa\",\"buttonLabel\":\"Zbuloni teatrin\"}"
+  },
+  {
+    "id": 7,
+    "pageKey": "poetry-house",
+    "sectionKey": "video",
+    "displayOrder": 0,
+    "isActive": true,
+    "title": "Inaugurimi i Teatrit të Poezisë",
+    "subtitle": null,
+    "content": "Pamje nga ceremonia e inaugurimit të Teatrit të Poezisë në Prishtinë, një hapësirë e re kushtuar artit dhe letërsisë.",
+    "extraJson": "{\"eyebrow\":\"Video\",\"videoUrl\":\"https://www.youtube.com/embed/SpK74zn2qkU\"}"
+  },
+  {
+    "id": 8,
+    "pageKey": "poetry-house",
+    "sectionKey": "news",
+    "displayOrder": 0,
+    "isActive": true,
+    "title": "Teatri i Poezisë në media",
+    "subtitle": null,
+    "content": "Artikuj, reportazhe dhe kronika mediatike mbi Shtëpinë e Poezisë dhe veprimtarinë e saj.",
+    "extraJson": "{\"eyebrow\":\"AKTUALITET\",\"emptyText\":\"Nuk janë shtuar ende raporte të lidhura.\",\"externalNews\":[{\"id\":\"korrespodenti-poetry-theatre\",\"source\":\"Korrespodenti\",\"title\":\"Ne Prishtine Inaugurohet Teatri i Poezise\",\"date\":\"2025-06-19T16:54:46+01:00\",\"url\":\"https://korrespodenti.com/lajme/ne-prishtine-inaugurohet-teatri-i-poezise/\",\"image\":\"/assets/poetry-house/5G7A4747-1-1920x1280.webp\",\"excerpt\":\"External report about the inauguration of the Poetry Theatre in Prishtina.\"},{\"id\":\"atv-poetry-theatre\",\"source\":\"ATV\",\"title\":\"Ne Prishtine Inaugurohet Teatri i Poezise\",\"date\":\"2025-06-19T13:46:07+00:00\",\"url\":\"https://atvlive.tv/ne-prishtine-inaugurohet-teatri-i-poezise/\",\"image\":\"/assets/poetry-house/8X4A4829-1920x1280.webp\",\"excerpt\":\"External report about the inauguration of the Poetry Theatre in Prishtina.\"}]}"
+  },
+  {
+    "id": 9,
+    "pageKey": "poetry-house",
+    "sectionKey": "gallery",
+    "displayOrder": 0,
+    "isActive": true,
+    "title": "Brenda Teatrit të Poezisë",
+    "subtitle": null,
+    "content": "Momente nga aktivitetet letrare, takimet me publikun dhe atmosfera në Shtëpinë e Poezisë.",
+    "extraJson": "{\"eyebrow\":\"Galeria\",\"images\":[{\"src\":\"/assets/poetry-house/8X4A4854-1920x1280.webp\",\"label\":\"Poetry Theatre stage\"},{\"src\":\"/assets/poetry-house/8X4A4829-1920x1280.webp\",\"label\":\"Poetry House audience\"},{\"src\":\"/assets/poetry-house/5G7A4747-1-1920x1280.webp\",\"label\":\"Poetry Theatre opening\"}]}"
+  }
+]

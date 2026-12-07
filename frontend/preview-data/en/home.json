@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "pageKey": "home",
+    "sectionKey": "hero",
+    "displayOrder": 10,
+    "isActive": true,
+    "title": "Poetry, scholarship, and the enduring language of memory",
+    "subtitle": null,
+    "content": "Welcome to the official website of Lulzim Tafa, dedicated to his literary work, academic career and public life.",
+    "extraJson": null
+  }
+]

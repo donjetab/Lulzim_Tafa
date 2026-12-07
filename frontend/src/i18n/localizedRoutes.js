@@ -10,6 +10,8 @@ const albanianRoutes = [
   ['/news', '/lajme'],
 ];
 
+export const publicPagePaths = ['/', ...albanianRoutes.map(([english]) => english)];
+
 function replaceRoutePrefix(pathname, routes, targetIndex) {
   const match = routes.find(([english, albanian]) => {
     const source = targetIndex === 1 ? english : albanian;

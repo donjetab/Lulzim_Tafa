@@ -1,0 +1,497 @@
+[
+  {
+    "key": "about.eyebrow",
+    "languageCode": "en",
+    "value": "About the Author"
+  },
+  {
+    "key": "about.galleryEyebrow",
+    "languageCode": "en",
+    "value": "PHOTOGRAPHIC ARCHIVE"
+  },
+  {
+    "key": "about.galleryTitle",
+    "languageCode": "en",
+    "value": "Gallery"
+  },
+  {
+    "key": "about.glanceEyebrow",
+    "languageCode": "en",
+    "value": "BRIEF BIOGRAPHY"
+  },
+  {
+    "key": "about.glanceTitle",
+    "languageCode": "en",
+    "value": "Biographical Notes"
+  },
+  {
+    "key": "about.lifeTitle",
+    "languageCode": "en",
+    "value": "Lulzim Tafa's Life"
+  },
+  {
+    "key": "about.readAllTestimonials",
+    "languageCode": "en",
+    "value": "READ ALL COMMENTARIES"
+  },
+  {
+    "key": "about.seeAllGallery",
+    "languageCode": "en",
+    "value": "VIEW GALLERY"
+  },
+  {
+    "key": "about.testimonialsEyebrow",
+    "languageCode": "en",
+    "value": "LITERARY CRITICISM"
+  },
+  {
+    "key": "about.testimonialsText",
+    "languageCode": "en",
+    "value": "Critical perspectives and commentaries by poets, writers and literary scholars."
+  },
+  {
+    "key": "about.testimonialsTitle",
+    "languageCode": "en",
+    "value": "On Lulzim Tafa"
+  },
+  {
+    "key": "about.title",
+    "languageCode": "en",
+    "value": "Lulzim Tafa"
+  },
+  {
+    "key": "awards.archiveLabel",
+    "languageCode": "en",
+    "value": "ARCHIVE"
+  },
+  {
+    "key": "awards.archiveTitle",
+    "languageCode": "en",
+    "value": "Honours Through the Years"
+  },
+  {
+    "key": "awards.eyebrow",
+    "languageCode": "en",
+    "value": "RECOGNITION AND CONTRIBUTION"
+  },
+  {
+    "key": "awards.intro",
+    "languageCode": "en",
+    "value": "National and international awards, decorations and honours recognising Lulzim Tafa’s literary achievements and contributions to art and culture."
+  },
+  {
+    "key": "awards.title",
+    "languageCode": "en",
+    "value": "Awards and Honours"
+  },
+  {
+    "key": "books.closeBook",
+    "languageCode": "en",
+    "value": "Close book"
+  },
+  {
+    "key": "books.eyebrow",
+    "languageCode": "en",
+    "value": "Books"
+  },
+  {
+    "key": "books.libraryEyebrow",
+    "languageCode": "en",
+    "value": "BIBLIOGRAPHY"
+  },
+  {
+    "key": "books.libraryText",
+    "languageCode": "en",
+    "value": "Browse Lulzim Tafa’s published works and discover more about each book, its publication history and translated editions."
+  },
+  {
+    "key": "books.libraryTitle",
+    "languageCode": "en",
+    "value": "All Publications"
+  },
+  {
+    "key": "books.text",
+    "languageCode": "en",
+    "value": "A chronological library of Lulzim Tafa's published poetry books and translated editions."
+  },
+  {
+    "key": "books.title",
+    "languageCode": "en",
+    "value": "The Bookshelf"
+  },
+  {
+    "key": "books.yearToConfirm",
+    "languageCode": "en",
+    "value": "Year to confirm"
+  },
+  {
+    "key": "footer.credit",
+    "languageCode": "en",
+    "value": "© 2026 LULZIM TAFA — Administered by Ardian Sallauka"
+  },
+  {
+    "key": "footer.description",
+    "languageCode": "en",
+    "value": "The official website of poet, writer and academic Lulzim Tafa. His literary works, publications and activities over the years."
+  },
+  {
+    "key": "footer.navigation",
+    "languageCode": "en",
+    "value": "Navigation"
+  },
+  {
+    "key": "footer.stayInTouch",
+    "languageCode": "en",
+    "value": "Stay in Touch"
+  },
+  {
+    "key": "footer.work",
+    "languageCode": "en",
+    "value": "Work"
+  },
+  {
+    "key": "gallery.eyebrow",
+    "languageCode": "en",
+    "value": "PHOTOGRAPHIC ARCHIVE"
+  },
+  {
+    "key": "gallery.text",
+    "languageCode": "en",
+    "value": "A collection of photographs documenting Lulzim Tafa’s life, literary career, academic work and public activities over the years."
+  },
+  {
+    "key": "gallery.title",
+    "languageCode": "en",
+    "value": "Photo Gallery"
+  },
+  {
+    "key": "home.booksText",
+    "languageCode": "en",
+    "value": "A selection of Lulzim Tafa’s recent publications, in Albanian and in translation."
+  },
+  {
+    "key": "home.exploreBooks",
+    "languageCode": "en",
+    "value": "Explore Books"
+  },
+  {
+    "key": "home.explorePoetry",
+    "languageCode": "en",
+    "value": "Explore Poetry"
+  },
+  {
+    "key": "home.featuredBooks",
+    "languageCode": "en",
+    "value": "PUBLICATIONS"
+  },
+  {
+    "key": "home.intro",
+    "languageCode": "en",
+    "value": "An authorial space dedicated to books, poetry, public thought, and the intellectual world of Lulzim Tafa"
+  },
+  {
+    "key": "home.latestBooks",
+    "languageCode": "en",
+    "value": "Latest Books"
+  },
+  {
+    "key": "home.latestNews",
+    "languageCode": "en",
+    "value": "LATEST"
+  },
+  {
+    "key": "home.newsText",
+    "languageCode": "en",
+    "value": "Literary events, media appearances, book launches and news from Lulzim Tafa’s public and literary life."
+  },
+  {
+    "key": "home.newsTitle",
+    "languageCode": "en",
+    "value": "News and Interviews"
+  },
+  {
+    "key": "home.poemFromCollection",
+    "languageCode": "en",
+    "value": "From the Collection"
+  },
+  {
+    "key": "home.poetryEyebrow",
+    "languageCode": "en",
+    "value": "FROM HIS POETIC WORKS"
+  },
+  {
+    "key": "home.poetryText",
+    "languageCode": "en",
+    "value": "Poetry holds a special place in Lulzim Tafa’s literary work. Here you can explore a selection of his poems, from his early publications to his most recent writings."
+  },
+  {
+    "key": "home.poetryTitle",
+    "languageCode": "en",
+    "value": "Through the Verse of Lulzim Tafa"
+  },
+  {
+    "key": "home.quote",
+    "languageCode": "en",
+    "value": "\"Poetry is like the Earth, just a little bigger.”"
+  },
+  {
+    "key": "home.quoteEyebrow",
+    "languageCode": "en",
+    "value": "THE POET'S VOICE"
+  },
+  {
+    "key": "home.quoteWatermark",
+    "languageCode": "en",
+    "value": "Literature"
+  },
+  {
+    "key": "home.readPoetry",
+    "languageCode": "en",
+    "value": "Read Poetry"
+  },
+  {
+    "key": "home.subtitle",
+    "languageCode": "en",
+    "value": "A voice shaped by scholarship, literature, and civic reflection."
+  },
+  {
+    "key": "home.viewAllBooks",
+    "languageCode": "en",
+    "value": "View All Books"
+  },
+  {
+    "key": "home.viewAllNews",
+    "languageCode": "en",
+    "value": "View All News"
+  },
+  {
+    "key": "language.label",
+    "languageCode": "en",
+    "value": "Language"
+  },
+  {
+    "key": "language.switchTo",
+    "languageCode": "en",
+    "value": "Switch language"
+  },
+  {
+    "key": "location",
+    "languageCode": "en",
+    "value": "Prishtina, Kosovo"
+  },
+  {
+    "key": "logo",
+    "languageCode": "en",
+    "value": "Lulzim Tafa"
+  },
+  {
+    "key": "nav.about",
+    "languageCode": "en",
+    "value": "About"
+  },
+  {
+    "key": "nav.awards",
+    "languageCode": "en",
+    "value": "Awards"
+  },
+  {
+    "key": "nav.biography",
+    "languageCode": "en",
+    "value": "Biography"
+  },
+  {
+    "key": "nav.books",
+    "languageCode": "en",
+    "value": "Books"
+  },
+  {
+    "key": "nav.gallery",
+    "languageCode": "en",
+    "value": "Gallery"
+  },
+  {
+    "key": "nav.home",
+    "languageCode": "en",
+    "value": "Home"
+  },
+  {
+    "key": "nav.interviews",
+    "languageCode": "en",
+    "value": "Interviews"
+  },
+  {
+    "key": "nav.news",
+    "languageCode": "en",
+    "value": "News"
+  },
+  {
+    "key": "nav.newsInterviews",
+    "languageCode": "en",
+    "value": "News & Interviews"
+  },
+  {
+    "key": "nav.othersAbout",
+    "languageCode": "en",
+    "value": "Others About LT"
+  },
+  {
+    "key": "nav.poetry",
+    "languageCode": "en",
+    "value": "Poetry"
+  },
+  {
+    "key": "nav.poetryHouse",
+    "languageCode": "en",
+    "value": "Poetry House"
+  },
+  {
+    "key": "nav.videoPoetry",
+    "languageCode": "en",
+    "value": "Video Poetry"
+  },
+  {
+    "key": "nav.writtenPoetry",
+    "languageCode": "en",
+    "value": "Written Poetry"
+  },
+  {
+    "key": "news.clear",
+    "languageCode": "en",
+    "value": "Clear"
+  },
+  {
+    "key": "news.empty",
+    "languageCode": "en",
+    "value": "No news found for your search."
+  },
+  {
+    "key": "news.emptyMedia",
+    "languageCode": "en",
+    "value": "No media outlets found for your search."
+  },
+  {
+    "key": "news.externalSourceLabel",
+    "languageCode": "en",
+    "value": "External"
+  },
+  {
+    "key": "news.eyebrow",
+    "languageCode": "en",
+    "value": "LATEST UPDATES"
+  },
+  {
+    "key": "news.openMediaPage",
+    "languageCode": "en",
+    "value": "Open media page for Lulzim Tafa"
+  },
+  {
+    "key": "news.searchMedia",
+    "languageCode": "en",
+    "value": "Search media"
+  },
+  {
+    "key": "news.searchMediaPlaceholder",
+    "languageCode": "en",
+    "value": "Search by title, topic or source"
+  },
+  {
+    "key": "news.searchNews",
+    "languageCode": "en",
+    "value": "Search"
+  },
+  {
+    "key": "news.searchNewsPlaceholder",
+    "languageCode": "en",
+    "value": "Search by title, topic or source"
+  },
+  {
+    "key": "news.sourcesLabel",
+    "languageCode": "en",
+    "value": "Sources"
+  },
+  {
+    "key": "news.sourcesTitle",
+    "languageCode": "en",
+    "value": "Read this story from other sources"
+  },
+  {
+    "key": "news.text",
+    "languageCode": "en",
+    "value": "Literary events, book launches, interviews and media appearances from Lulzim Tafa’s literary and public life."
+  },
+  {
+    "key": "news.title",
+    "languageCode": "en",
+    "value": "News and Interviews"
+  },
+  {
+    "key": "poetry.all",
+    "languageCode": "en",
+    "value": "All"
+  },
+  {
+    "key": "poetry.clearSearch",
+    "languageCode": "en",
+    "value": "Clear search"
+  },
+  {
+    "key": "poetry.empty",
+    "languageCode": "en",
+    "value": "No poems found."
+  },
+  {
+    "key": "poetry.eyebrow",
+    "languageCode": "en",
+    "value": "POETIC WORKS"
+  },
+  {
+    "key": "poetry.readPoem",
+    "languageCode": "en",
+    "value": "POETRY"
+  },
+  {
+    "key": "poetry.searchLabel",
+    "languageCode": "en",
+    "value": "Search Poetry"
+  },
+  {
+    "key": "poetry.searchPlaceholder",
+    "languageCode": "en",
+    "value": "Search by title"
+  },
+  {
+    "key": "poetry.seeMore",
+    "languageCode": "en",
+    "value": "See more poems"
+  },
+  {
+    "key": "poetry.text",
+    "languageCode": "en",
+    "value": "A collection of Lulzim Tafa’s poems in their original language and in translation. Discover his poetry through written verse and artistic recitations."
+  },
+  {
+    "key": "poetry.title",
+    "languageCode": "en",
+    "value": "Poetry by Lulzim Tafa"
+  },
+  {
+    "key": "poetry.videoEmpty",
+    "languageCode": "en",
+    "value": "Video poetry items are ready to be added."
+  },
+  {
+    "key": "poetry.videoText",
+    "languageCode": "en",
+    "value": "A selection of Lulzim Tafa’s poetry presented through different forms of artistic expression."
+  },
+  {
+    "key": "poetry.videoTitle",
+    "languageCode": "en",
+    "value": "Verse on Screen"
+  },
+  {
+    "key": "subtitle",
+    "languageCode": "en",
+    "value": "Poet, Writer and Academic"
+  }
+]

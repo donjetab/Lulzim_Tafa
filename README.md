@@ -155,3 +155,25 @@ The backend defaults to LocalDB:
 ```text
 Server=(localdb)\MSSQLLocalDB;Database=LulzimTafaDb;Trusted_Connection=True;MultipleActiveResultSets=true;TrustServerCertificate=True
 ```
+
+## Content modes
+
+The frontend uses the same CMS data layer in both modes. Vite reads these settings at build time.
+
+| Variable | Preview on GitHub Pages | Production |
+|---|---|---|
+| `VITE_CONTENT_MODE` | `preview` | `production` or unset |
+| `VITE_API_BASE_URL` | Unused | Public API origin, or unset when the frontend and backend share an origin |
+| `VITE_BASE_PATH` | Repository path, such as `/Lulzim_Tafa/` | Public base path, such as `/` |
+
+The GitHub Pages workflow defaults to preview and copies the checked-in snapshot into its static output. It also builds entry pages for public URLs and a fallback for legacy links. Admin and live CMS updates require the production backend.
+
+To refresh the snapshot, start the API locally and run from the project root:
+
+```powershell
+npm.cmd --prefix frontend run export:preview
+```
+
+Pass another public API origin with `npm.cmd --prefix frontend run export:preview -- https://example.com`. The exporter reads public endpoints without signing in, filters records and fields, and copies only referenced public uploads. The output lives in `frontend/preview-data`. Commit that directory to update the next GitHub Pages build.
+
+To run the snapshot locally, set `$env:VITE_CONTENT_MODE = 'preview'` before running the frontend. In production, the build excludes the snapshot and fetches CMS content from the API. For separate frontend and API origins, configure the backend's CORS allowlist with an environment variable such as `Cors__AllowedOrigins__0=https://your-account.github.io`.

@@ -1,10 +1,8 @@
 import { createContext, useContext, useEffect, useMemo, useState } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { getLanguageFromPath, localizePublicPath } from './localizedRoutes.js';
+import { cms } from '../data/api.js';
 import { trackOpeningTask } from '../utils/openingReadiness.js';
-
-const API_BASE = import.meta.env.VITE_API_BASE_URL
-  || (['5173', '5174'].includes(window.location.port) ? `${window.location.protocol}//${window.location.hostname}:5000` : '');
 
 export const languageOptions = [
   { code: 'sq', label: 'Albanian', shortLabel: 'ALB' },
@@ -183,8 +181,7 @@ export function LanguageProvider({ children }) {
   useEffect(() => {
     let isMounted = true;
 
-    const translations = fetch(`${API_BASE}/api/site-translations`, { cache: 'no-store' })
-      .then((response) => (response.ok ? response.json() : Promise.reject(new Error('Could not load translations'))))
+    const translations = cms.getSiteTranslations()
       .then((settings) => {
         if (isMounted) setCmsTranslations(normalizeTranslationSettings(settings));
       })

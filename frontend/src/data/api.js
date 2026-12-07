@@ -1,7 +1,9 @@
 import { useEffect, useState } from 'react';
+import { requestContent as request, resolveUploadUrl } from './cmsTransport.js';
 import { trackOpeningTask } from '../utils/openingReadiness.js';
 import { readSiteChrome, siteChromeKeys } from './siteChrome.js';
 import { readBiographyDetails } from './aboutBiography.js';
+import { getNewsRouteSlug, slugify } from '../utils/slugify.js';
 import heroPortraitUrl from '../assets/backgrounds/hero-portrait.png';
 import mainBackgroundUrl from '../assets/backgrounds/main-background.png';
 import parallaxUrl from '../assets/decorative/parallax.png';
@@ -11,8 +13,6 @@ import homeBookTwoUrl from '../assets/mockups/hp-ekspozite-me-enderra.png';
 import homeBookThreeUrl from '../assets/mockups/hp-rivali-adamit.png';
 import homeBookFourUrl from '../assets/mockups/hp-flirt.png';
 
-export const API_BASE = import.meta.env.VITE_API_BASE_URL
-  || (['5173', '5174'].includes(window.location.port) ? `${window.location.protocol}//${window.location.hostname}:5000` : '');
 const APP_BASE = import.meta.env.BASE_URL || '/';
 const assetModules = import.meta.glob('../assets/**/*', { eager: true, query: '?url', import: 'default' });
 const assetUrlMap = new Map(Object.entries(assetModules).map(([assetPath, url]) => [
@@ -160,15 +160,6 @@ function normalizePoem(poem) {
   };
 }
 
-function slugFromText(value) {
-  return String(value || '')
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '');
-}
-
 function getYouTubeVideoId(url = '') {
   if (!url) return '';
 
@@ -216,13 +207,11 @@ function normalizeNews(article) {
   const image = firstPresent(article.imagePath, article.image, gallery[0], youtubeThumbnail);
   const thumbnail = firstPresent(article.thumbnailImagePath, article.thumbnail, image);
   const relatedSources = parseJsonArray(article.relatedSourcesJson, article.relatedSources ?? []);
-  const titleSlug = slugFromText(article.title);
   const savedSlug = article.slug ?? '';
-  const publicSlug = savedSlug.startsWith('video-') && titleSlug ? titleSlug : savedSlug || titleSlug;
 
   return {
     ...article,
-    slug: publicSlug,
+    slug: getNewsRouteSlug(article),
     savedSlug,
     image,
     thumbnail,
@@ -240,7 +229,7 @@ function normalizeNews(article) {
 function normalizeAward(award) {
   return {
     ...award,
-    slug: award.slug || slugFromText(award.title),
+    slug: award.slug || slugify(award.title),
     icon: award.iconPath ?? award.icon ?? '',
     image: award.certificateImagePath ?? award.image ?? '',
     layout: award.layout ?? '',
@@ -283,44 +272,10 @@ function newestFirst(items) {
     .map(({ item }) => item);
 }
 
-const pendingRequests = new Map();
-
-function request(path) {
-  const pending = pendingRequests.get(path);
-  if (pending) return pending;
-
-  const response = fetchCmsData(path).finally(() => pendingRequests.delete(path));
-  pendingRequests.set(path, response);
-  return response;
-}
-
-async function fetchCmsData(path) {
-  const response = await fetch(`${API_BASE}${path}`, { cache: 'no-store' });
-  const responseText = await response.text();
-  let responseData = null;
-
-  if (responseText) {
-    try {
-      responseData = JSON.parse(responseText);
-    } catch {
-      responseData = responseText;
-    }
-  }
-
-  if (!response.ok) {
-    const message = typeof responseData === 'string'
-      ? responseData
-      : responseData?.message || responseData?.error || `Request failed with status ${response.status}.`;
-    throw new Error(message);
-  }
-
-  return responseData;
-}
-
 export function resolveMediaUrl(path) {
   if (!path) return '';
   if (/^(https?:|data:|blob:)/i.test(path)) return path;
-  if (path.startsWith('/uploads/')) return `${API_BASE}${path}`;
+  if (path.startsWith('/uploads/')) return resolveUploadUrl(path);
   if (path.startsWith('/assets/')) return assetUrlMap.get(path) ?? siteAssetUrlMap.get(path) ?? `${APP_BASE}${path.slice(1)}`;
   return path;
 }
@@ -377,6 +332,7 @@ export const fallbackData = {
 };
 
 export const cms = {
+  getSiteTranslations: () => request('/api/site-translations'),
   getSiteSettings: async (language = 'en') => {
     const translationRequests = language === 'en'
       ? [request('/api/site-translations?lang=en'), Promise.resolve([])]

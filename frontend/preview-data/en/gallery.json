@@ -1,0 +1,856 @@
+[
+  {
+    "id": 2,
+    "imagePath": "/assets/gallery/146937627_3540584149373489_2552953367636414334_n.jpg",
+    "caption": "Academic ceremony",
+    "isFeatured": false,
+    "displayOrder": 2
+  },
+  {
+    "id": 1,
+    "imagePath": "/assets/gallery/1-1.jpg",
+    "caption": "Public address",
+    "isFeatured": false,
+    "displayOrder": 3
+  },
+  {
+    "id": 6,
+    "imagePath": "/assets/gallery/284102913_5684320671601017_89405055336984721_n.jfif",
+    "caption": "Gallery image 6",
+    "isFeatured": false,
+    "displayOrder": 4
+  },
+  {
+    "id": 3,
+    "imagePath": "/assets/gallery/2-2.jpg",
+    "caption": "International recognition",
+    "isFeatured": false,
+    "displayOrder": 5
+  },
+  {
+    "id": 4,
+    "imagePath": "/assets/gallery/267135857_4450740415024520_3252953420781132095_n.webp",
+    "caption": "Award moment",
+    "isFeatured": false,
+    "displayOrder": 6
+  },
+  {
+    "id": 5,
+    "imagePath": "/assets/gallery/275191654_4740360179395874_1536717106444474139_n.webp",
+    "caption": "Literary exchange",
+    "isFeatured": false,
+    "displayOrder": 7
+  },
+  {
+    "id": 7,
+    "imagePath": "/assets/gallery/330164697_5770744563008905_5185248576653518674_n-1.webp",
+    "caption": "Gallery image 7",
+    "isFeatured": false,
+    "displayOrder": 8
+  },
+  {
+    "id": 8,
+    "imagePath": "/assets/gallery/480510675_1088301176661262_2758571281268177689_n.jpg",
+    "caption": "Gallery image 8",
+    "isFeatured": false,
+    "displayOrder": 9
+  },
+  {
+    "id": 9,
+    "imagePath": "/assets/gallery/485897418_1113519144139465_954370382666502133_n.jpg",
+    "caption": "Gallery image 9",
+    "isFeatured": false,
+    "displayOrder": 10
+  },
+  {
+    "id": 10,
+    "imagePath": "/assets/gallery/487973549_1122309223260457_7735157278567811874_n.jpg",
+    "caption": "Gallery image 10",
+    "isFeatured": false,
+    "displayOrder": 11
+  },
+  {
+    "id": 13,
+    "imagePath": "/assets/gallery/5G7A1860-3-scaled.jpg",
+    "caption": "Gallery image 13",
+    "isFeatured": false,
+    "displayOrder": 12
+  },
+  {
+    "id": 11,
+    "imagePath": "/assets/gallery/5G7A0029-4-scaled.jpg",
+    "caption": "Gallery image 11",
+    "isFeatured": false,
+    "displayOrder": 13
+  },
+  {
+    "id": 12,
+    "imagePath": "/assets/gallery/5G7A0215-3-scaled.jpg",
+    "caption": "Gallery image 12",
+    "isFeatured": false,
+    "displayOrder": 14
+  },
+  {
+    "id": 14,
+    "imagePath": "/assets/gallery/5G7A3969-1-scaled.jpg",
+    "caption": "Gallery image 14",
+    "isFeatured": false,
+    "displayOrder": 15
+  },
+  {
+    "id": 15,
+    "imagePath": "/assets/gallery/5G7A3973-scaled.jpg",
+    "caption": "Gallery image 15",
+    "isFeatured": false,
+    "displayOrder": 16
+  },
+  {
+    "id": 16,
+    "imagePath": "/assets/gallery/5G7A8472-scaled.jpg",
+    "caption": "Gallery image 16",
+    "isFeatured": false,
+    "displayOrder": 17
+  },
+  {
+    "id": 17,
+    "imagePath": "/assets/gallery/about1.jpg",
+    "caption": "Gallery image 17",
+    "isFeatured": false,
+    "displayOrder": 18
+  },
+  {
+    "id": 18,
+    "imagePath": "/assets/gallery/Foto_LTafa-1.webp",
+    "caption": "Gallery image 18",
+    "isFeatured": false,
+    "displayOrder": 19
+  },
+  {
+    "id": 19,
+    "imagePath": "/assets/gallery/foto-1.jpg",
+    "caption": "Gallery image 19",
+    "isFeatured": false,
+    "displayOrder": 20
+  },
+  {
+    "id": 20,
+    "imagePath": "/assets/gallery/foto-2.jpg",
+    "caption": "Gallery image 20",
+    "isFeatured": false,
+    "displayOrder": 21
+  },
+  {
+    "id": 21,
+    "imagePath": "/assets/gallery/foto-3.jpg",
+    "caption": "Decoration from the President of the Republic of Kosovo",
+    "isFeatured": false,
+    "displayOrder": 22
+  },
+  {
+    "id": 22,
+    "imagePath": "/assets/gallery/foto-4.jpg",
+    "caption": "Gallery image 22",
+    "isFeatured": false,
+    "displayOrder": 23
+  },
+  {
+    "id": 23,
+    "imagePath": "/assets/gallery/foto-5.jpg",
+    "caption": "Gallery image 23",
+    "isFeatured": false,
+    "displayOrder": 24
+  },
+  {
+    "id": 24,
+    "imagePath": "/assets/gallery/foto-6.jpg",
+    "caption": "Gallery image 24",
+    "isFeatured": false,
+    "displayOrder": 25
+  },
+  {
+    "id": 25,
+    "imagePath": "/assets/gallery/foto-7.jpg",
+    "caption": "Gallery image 25",
+    "isFeatured": false,
+    "displayOrder": 26
+  },
+  {
+    "id": 26,
+    "imagePath": "/assets/gallery/foto-8.jpg",
+    "caption": "Gallery image 26",
+    "isFeatured": false,
+    "displayOrder": 27
+  },
+  {
+    "id": 27,
+    "imagePath": "/assets/gallery/image00001.webp",
+    "caption": "Gallery image 27",
+    "isFeatured": false,
+    "displayOrder": 28
+  },
+  {
+    "id": 28,
+    "imagePath": "/assets/gallery/image00002.webp",
+    "caption": "Gallery image 28",
+    "isFeatured": false,
+    "displayOrder": 29
+  },
+  {
+    "id": 29,
+    "imagePath": "/assets/gallery/image00003.webp",
+    "caption": "Gallery image 29",
+    "isFeatured": false,
+    "displayOrder": 30
+  },
+  {
+    "id": 30,
+    "imagePath": "/assets/gallery/image00004.webp",
+    "caption": "Gallery image 30",
+    "isFeatured": false,
+    "displayOrder": 31
+  },
+  {
+    "id": 31,
+    "imagePath": "/assets/gallery/image00005.webp",
+    "caption": "Gallery image 31",
+    "isFeatured": false,
+    "displayOrder": 32
+  },
+  {
+    "id": 32,
+    "imagePath": "/assets/gallery/image00006.webp",
+    "caption": "Gallery image 32",
+    "isFeatured": false,
+    "displayOrder": 33
+  },
+  {
+    "id": 33,
+    "imagePath": "/assets/gallery/image00008.webp",
+    "caption": "Gallery image 33",
+    "isFeatured": false,
+    "displayOrder": 34
+  },
+  {
+    "id": 34,
+    "imagePath": "/assets/gallery/image00009.webp",
+    "caption": "Gallery image 34",
+    "isFeatured": false,
+    "displayOrder": 35
+  },
+  {
+    "id": 35,
+    "imagePath": "/assets/gallery/image00010.webp",
+    "caption": "Gallery image 35",
+    "isFeatured": false,
+    "displayOrder": 36
+  },
+  {
+    "id": 36,
+    "imagePath": "/assets/gallery/image00011.webp",
+    "caption": "Gallery image 36",
+    "isFeatured": false,
+    "displayOrder": 37
+  },
+  {
+    "id": 37,
+    "imagePath": "/assets/gallery/image00013.webp",
+    "caption": "Gallery image 37",
+    "isFeatured": false,
+    "displayOrder": 38
+  },
+  {
+    "id": 38,
+    "imagePath": "/assets/gallery/image00014.jpeg",
+    "caption": "Gallery image 38",
+    "isFeatured": false,
+    "displayOrder": 39
+  },
+  {
+    "id": 39,
+    "imagePath": "/assets/gallery/image00015.jpeg",
+    "caption": "Gallery image 39",
+    "isFeatured": false,
+    "displayOrder": 40
+  },
+  {
+    "id": 40,
+    "imagePath": "/assets/gallery/image00016.jpeg",
+    "caption": "Gallery image 40",
+    "isFeatured": false,
+    "displayOrder": 41
+  },
+  {
+    "id": 41,
+    "imagePath": "/assets/gallery/image00017.jpeg",
+    "caption": "Gallery image 41",
+    "isFeatured": false,
+    "displayOrder": 42
+  },
+  {
+    "id": 42,
+    "imagePath": "/assets/gallery/image00018.jpeg",
+    "caption": "Gallery image 42",
+    "isFeatured": false,
+    "displayOrder": 43
+  },
+  {
+    "id": 43,
+    "imagePath": "/assets/gallery/image00019.jpeg",
+    "caption": "Gallery image 43",
+    "isFeatured": false,
+    "displayOrder": 44
+  },
+  {
+    "id": 44,
+    "imagePath": "/assets/gallery/image00021.jpeg",
+    "caption": "Gallery image 44",
+    "isFeatured": false,
+    "displayOrder": 45
+  },
+  {
+    "id": 45,
+    "imagePath": "/assets/gallery/image00022.jpeg",
+    "caption": "Gallery image 45",
+    "isFeatured": false,
+    "displayOrder": 46
+  },
+  {
+    "id": 46,
+    "imagePath": "/assets/gallery/image00023.jpeg",
+    "caption": "Gallery image 46",
+    "isFeatured": false,
+    "displayOrder": 47
+  },
+  {
+    "id": 47,
+    "imagePath": "/assets/gallery/image00024.jpeg",
+    "caption": "Gallery image 47",
+    "isFeatured": false,
+    "displayOrder": 48
+  },
+  {
+    "id": 48,
+    "imagePath": "/assets/gallery/image00026.jpeg",
+    "caption": "Gallery image 48",
+    "isFeatured": false,
+    "displayOrder": 49
+  },
+  {
+    "id": 49,
+    "imagePath": "/assets/gallery/image00027.jpeg",
+    "caption": "Gallery image 49",
+    "isFeatured": false,
+    "displayOrder": 50
+  },
+  {
+    "id": 50,
+    "imagePath": "/assets/gallery/image00028.jpeg",
+    "caption": "Gallery image 50",
+    "isFeatured": false,
+    "displayOrder": 51
+  },
+  {
+    "id": 51,
+    "imagePath": "/assets/gallery/image00029.jpeg",
+    "caption": "Gallery image 51",
+    "isFeatured": false,
+    "displayOrder": 52
+  },
+  {
+    "id": 52,
+    "imagePath": "/assets/gallery/image00030.jpeg",
+    "caption": "Gallery image 52",
+    "isFeatured": false,
+    "displayOrder": 53
+  },
+  {
+    "id": 53,
+    "imagePath": "/assets/gallery/image00031.jpeg",
+    "caption": "Gallery image 53",
+    "isFeatured": false,
+    "displayOrder": 54
+  },
+  {
+    "id": 54,
+    "imagePath": "/assets/gallery/image00032.jpeg",
+    "caption": "Gallery image 54",
+    "isFeatured": false,
+    "displayOrder": 55
+  },
+  {
+    "id": 55,
+    "imagePath": "/assets/gallery/image00033.jpeg",
+    "caption": "Gallery image 55",
+    "isFeatured": false,
+    "displayOrder": 56
+  },
+  {
+    "id": 56,
+    "imagePath": "/assets/gallery/image00036.jpeg",
+    "caption": "Gallery image 56",
+    "isFeatured": false,
+    "displayOrder": 57
+  },
+  {
+    "id": 57,
+    "imagePath": "/assets/gallery/image00039.jpeg",
+    "caption": "Gallery image 57",
+    "isFeatured": false,
+    "displayOrder": 58
+  },
+  {
+    "id": 58,
+    "imagePath": "/assets/gallery/image000395.jpeg",
+    "caption": "Gallery image 58",
+    "isFeatured": false,
+    "displayOrder": 59
+  },
+  {
+    "id": 59,
+    "imagePath": "/assets/gallery/image00040.jpeg",
+    "caption": "Gallery image 59",
+    "isFeatured": false,
+    "displayOrder": 60
+  },
+  {
+    "id": 60,
+    "imagePath": "/assets/gallery/image00041.jpeg",
+    "caption": "Gallery image 60",
+    "isFeatured": false,
+    "displayOrder": 61
+  },
+  {
+    "id": 61,
+    "imagePath": "/assets/gallery/image00042.jpeg",
+    "caption": "Gallery image 61",
+    "isFeatured": false,
+    "displayOrder": 62
+  },
+  {
+    "id": 62,
+    "imagePath": "/assets/gallery/image00044.jpeg",
+    "caption": "Gallery image 62",
+    "isFeatured": false,
+    "displayOrder": 63
+  },
+  {
+    "id": 63,
+    "imagePath": "/assets/gallery/image00047.jpeg",
+    "caption": "Gallery image 63",
+    "isFeatured": false,
+    "displayOrder": 64
+  },
+  {
+    "id": 64,
+    "imagePath": "/assets/gallery/image00048.jpeg",
+    "caption": "Gallery image 64",
+    "isFeatured": false,
+    "displayOrder": 65
+  },
+  {
+    "id": 65,
+    "imagePath": "/assets/gallery/image00051.jpeg",
+    "caption": "Gallery image 65",
+    "isFeatured": false,
+    "displayOrder": 66
+  },
+  {
+    "id": 66,
+    "imagePath": "/assets/gallery/image00052.jpeg",
+    "caption": "Gallery image 66",
+    "isFeatured": false,
+    "displayOrder": 67
+  },
+  {
+    "id": 67,
+    "imagePath": "/assets/gallery/image00053.jpeg",
+    "caption": "Gallery image 67",
+    "isFeatured": false,
+    "displayOrder": 68
+  },
+  {
+    "id": 68,
+    "imagePath": "/assets/gallery/image00054.jpeg",
+    "caption": "Gallery image 68",
+    "isFeatured": false,
+    "displayOrder": 69
+  },
+  {
+    "id": 69,
+    "imagePath": "/assets/gallery/image00056.jpeg",
+    "caption": "Gallery image 69",
+    "isFeatured": false,
+    "displayOrder": 70
+  },
+  {
+    "id": 70,
+    "imagePath": "/assets/gallery/image00057.jpeg",
+    "caption": "Gallery image 70",
+    "isFeatured": false,
+    "displayOrder": 71
+  },
+  {
+    "id": 71,
+    "imagePath": "/assets/gallery/image00059.jpeg",
+    "caption": "Gallery image 71",
+    "isFeatured": false,
+    "displayOrder": 72
+  },
+  {
+    "id": 72,
+    "imagePath": "/assets/gallery/image00060.jpeg",
+    "caption": "Gallery image 72",
+    "isFeatured": false,
+    "displayOrder": 73
+  },
+  {
+    "id": 73,
+    "imagePath": "/assets/gallery/image00061.jpeg",
+    "caption": "Gallery image 73",
+    "isFeatured": false,
+    "displayOrder": 74
+  },
+  {
+    "id": 74,
+    "imagePath": "/assets/gallery/image00062.jpeg",
+    "caption": "Gallery image 74",
+    "isFeatured": false,
+    "displayOrder": 75
+  },
+  {
+    "id": 75,
+    "imagePath": "/assets/gallery/image00063.jpeg",
+    "caption": "Gallery image 75",
+    "isFeatured": false,
+    "displayOrder": 76
+  },
+  {
+    "id": 76,
+    "imagePath": "/assets/gallery/IMG-0c85e76c63a5ac72e507c9f5cd80ce1e-V.jpg",
+    "caption": "Gallery image 76",
+    "isFeatured": false,
+    "displayOrder": 77
+  },
+  {
+    "id": 77,
+    "imagePath": "/assets/gallery/IMG-0eba349ce39b4b293b0f92fb6a4c7160-V.jpg",
+    "caption": "Gallery image 77",
+    "isFeatured": false,
+    "displayOrder": 78
+  },
+  {
+    "id": 78,
+    "imagePath": "/assets/gallery/IMG-2881981c9f72d34b061c6a5322fc96b1-V.jpg",
+    "caption": "Gallery image 78",
+    "isFeatured": false,
+    "displayOrder": 79
+  },
+  {
+    "id": 79,
+    "imagePath": "/assets/gallery/IMG-42d3684e796b90e562e562e27dfc5dfd-V-e1723024434929.jpg",
+    "caption": "Gallery image 79",
+    "isFeatured": false,
+    "displayOrder": 80
+  },
+  {
+    "id": 80,
+    "imagePath": "/assets/gallery/IMG-825b046211d010ed40ccd1d463bbb1b6-V.jpg",
+    "caption": "Gallery image 80",
+    "isFeatured": false,
+    "displayOrder": 81
+  },
+  {
+    "id": 81,
+    "imagePath": "/assets/gallery/IMG-830708e6feea25739ab9ed5895aaea3d-V.jpg",
+    "caption": "Gallery image 81",
+    "isFeatured": false,
+    "displayOrder": 82
+  },
+  {
+    "id": 82,
+    "imagePath": "/assets/gallery/IMG-863ac90b6bd920bf8f66fb6be385bd4e-V.jpg",
+    "caption": "Gallery image 82",
+    "isFeatured": false,
+    "displayOrder": 83
+  },
+  {
+    "id": 83,
+    "imagePath": "/assets/gallery/IMG-8e1773283e3680685d893c36a72ef7ba-V.jpg",
+    "caption": "Gallery image 83",
+    "isFeatured": false,
+    "displayOrder": 84
+  },
+  {
+    "id": 84,
+    "imagePath": "/assets/gallery/IMG-b74024668cce12dc192fdecb8eac107e-V.jpg",
+    "caption": "Gallery image 84",
+    "isFeatured": false,
+    "displayOrder": 85
+  },
+  {
+    "id": 85,
+    "imagePath": "/assets/gallery/IMG-c22093ed7cfe8de84ecbe173a9904af2-V.jpg",
+    "caption": "Gallery image 85",
+    "isFeatured": false,
+    "displayOrder": 86
+  },
+  {
+    "id": 86,
+    "imagePath": "/assets/gallery/IMG-c4ed9114bd205eb08b8ed0e3fc12fd20-V.jpg",
+    "caption": "Gallery image 86",
+    "isFeatured": false,
+    "displayOrder": 87
+  },
+  {
+    "id": 87,
+    "imagePath": "/assets/gallery/IMG-c6e21e2cc3f0004a748c58ac36901e09-V.jpg",
+    "caption": "Gallery image 87",
+    "isFeatured": false,
+    "displayOrder": 88
+  },
+  {
+    "id": 88,
+    "imagePath": "/assets/gallery/IMG-cccf6f18d2dc8c713ac7ac7e9226be22-V.jpg",
+    "caption": "Gallery image 88",
+    "isFeatured": false,
+    "displayOrder": 89
+  },
+  {
+    "id": 89,
+    "imagePath": "/assets/gallery/IMG-e49d61b11a42929cabb68750717a5ebe-V-e1723024800834.jpg",
+    "caption": "Gallery image 89",
+    "isFeatured": false,
+    "displayOrder": 90
+  },
+  {
+    "id": 90,
+    "imagePath": "/assets/gallery/IMG-f625ab6cfe206c4d8c3857cd94ceed49-V.jpg",
+    "caption": "Gallery image 90",
+    "isFeatured": false,
+    "displayOrder": 91
+  },
+  {
+    "id": 91,
+    "imagePath": "/assets/gallery/IMG-fea5c2c9cdfcbed796d45fb25e628de1-V.jpg",
+    "caption": "Gallery image 91",
+    "isFeatured": false,
+    "displayOrder": 92
+  },
+  {
+    "id": 92,
+    "imagePath": "/assets/gallery/Kadare.jpg",
+    "caption": "Gallery image 92",
+    "isFeatured": false,
+    "displayOrder": 93
+  },
+  {
+    "id": 93,
+    "imagePath": "/assets/gallery/lt-ft-1.jpg",
+    "caption": "Gallery image 93",
+    "isFeatured": false,
+    "displayOrder": 94
+  },
+  {
+    "id": 94,
+    "imagePath": "/assets/gallery/lt-ft-2-10.jpg",
+    "caption": "Gallery image 94",
+    "isFeatured": false,
+    "displayOrder": 95
+  },
+  {
+    "id": 95,
+    "imagePath": "/assets/gallery/lt-ft-2-5.jpg",
+    "caption": "Gallery image 95",
+    "isFeatured": false,
+    "displayOrder": 96
+  },
+  {
+    "id": 96,
+    "imagePath": "/assets/gallery/lt-ft-2-6.jpg",
+    "caption": "Gallery image 96",
+    "isFeatured": false,
+    "displayOrder": 97
+  },
+  {
+    "id": 97,
+    "imagePath": "/assets/gallery/lt-ft-2-7.jpg",
+    "caption": "Gallery image 97",
+    "isFeatured": false,
+    "displayOrder": 98
+  },
+  {
+    "id": 98,
+    "imagePath": "/assets/gallery/lt-ft-2-8.jpg",
+    "caption": "Gallery image 98",
+    "isFeatured": false,
+    "displayOrder": 99
+  },
+  {
+    "id": 99,
+    "imagePath": "/assets/gallery/lt-ft-2-9.jpg",
+    "caption": "Gallery image 99",
+    "isFeatured": false,
+    "displayOrder": 100
+  },
+  {
+    "id": 100,
+    "imagePath": "/assets/gallery/lt-ft-2.jpg",
+    "caption": "Gallery image 100",
+    "isFeatured": false,
+    "displayOrder": 101
+  },
+  {
+    "id": 101,
+    "imagePath": "/assets/gallery/lt-ft-3-1.jpg",
+    "caption": "Gallery image 101",
+    "isFeatured": false,
+    "displayOrder": 102
+  },
+  {
+    "id": 102,
+    "imagePath": "/assets/gallery/lt-ft-3-2.jpg",
+    "caption": "Gallery image 102",
+    "isFeatured": false,
+    "displayOrder": 103
+  },
+  {
+    "id": 103,
+    "imagePath": "/assets/gallery/lt-ft-3-3.jpg",
+    "caption": "Gallery image 103",
+    "isFeatured": false,
+    "displayOrder": 104
+  },
+  {
+    "id": 104,
+    "imagePath": "/assets/gallery/lt-ft-3-4.jpg",
+    "caption": "Gallery image 104",
+    "isFeatured": false,
+    "displayOrder": 105
+  },
+  {
+    "id": 105,
+    "imagePath": "/assets/gallery/lt-ft-3-5.jpg",
+    "caption": "Gallery image 105",
+    "isFeatured": false,
+    "displayOrder": 106
+  },
+  {
+    "id": 106,
+    "imagePath": "/assets/gallery/lt-ft-3.jpg",
+    "caption": "Gallery image 106",
+    "isFeatured": false,
+    "displayOrder": 107
+  },
+  {
+    "id": 107,
+    "imagePath": "/assets/gallery/lt-ft-6.jpg",
+    "caption": "Gallery image 107",
+    "isFeatured": false,
+    "displayOrder": 108
+  },
+  {
+    "id": 108,
+    "imagePath": "/assets/gallery/LTAFA-PIC1.jpg",
+    "caption": "Gallery image 108",
+    "isFeatured": false,
+    "displayOrder": 109
+  },
+  {
+    "id": 109,
+    "imagePath": "/assets/gallery/LTAFA-PIC10.jpg",
+    "caption": "Gallery image 109",
+    "isFeatured": false,
+    "displayOrder": 110
+  },
+  {
+    "id": 110,
+    "imagePath": "/assets/gallery/LTAFA-PIC12.jpg",
+    "caption": "Gallery image 110",
+    "isFeatured": false,
+    "displayOrder": 111
+  },
+  {
+    "id": 111,
+    "imagePath": "/assets/gallery/LTAFA-PIC2.jpg",
+    "caption": "Gallery image 111",
+    "isFeatured": false,
+    "displayOrder": 112
+  },
+  {
+    "id": 112,
+    "imagePath": "/assets/gallery/LTAFA-PIC3.jpg",
+    "caption": "Gallery image 112",
+    "isFeatured": false,
+    "displayOrder": 113
+  },
+  {
+    "id": 113,
+    "imagePath": "/assets/gallery/LTAFA-PIC4.jpg",
+    "caption": "Gallery image 113",
+    "isFeatured": false,
+    "displayOrder": 114
+  },
+  {
+    "id": 114,
+    "imagePath": "/assets/gallery/LTAFA-PIC5.jpg",
+    "caption": "Gallery image 114",
+    "isFeatured": false,
+    "displayOrder": 115
+  },
+  {
+    "id": 115,
+    "imagePath": "/assets/gallery/LTAFA-PIC6.jpg",
+    "caption": "Gallery image 115",
+    "isFeatured": false,
+    "displayOrder": 116
+  },
+  {
+    "id": 116,
+    "imagePath": "/assets/gallery/LTAFA-PIC7.jpg",
+    "caption": "Gallery image 116",
+    "isFeatured": false,
+    "displayOrder": 117
+  },
+  {
+    "id": 117,
+    "imagePath": "/assets/gallery/LTAFA-PIC8.jpg",
+    "caption": "Gallery image 117",
+    "isFeatured": false,
+    "displayOrder": 118
+  },
+  {
+    "id": 118,
+    "imagePath": "/assets/gallery/LTAFA-PIC9.jpg",
+    "caption": "Gallery image 118",
+    "isFeatured": false,
+    "displayOrder": 119
+  },
+  {
+    "id": 119,
+    "imagePath": "/assets/gallery/Lulzim Tafa 1.jpg",
+    "caption": "Gallery image 119",
+    "isFeatured": false,
+    "displayOrder": 120
+  },
+  {
+    "id": 120,
+    "imagePath": "/assets/gallery/Lulzim-Tafa-Skender-Gjinushi-1068x638-2.webp",
+    "caption": "Gallery image 120",
+    "isFeatured": false,
+    "displayOrder": 121
+  },
+  {
+    "id": 121,
+    "imagePath": "/assets/gallery/lulzim.jpg",
+    "caption": "Poeti Lulzim Tafa",
+    "isFeatured": false,
+    "displayOrder": 122
+  },
+  {
+    "id": 124,
+    "imagePath": "/uploads/gallery/3f79c690b1584cfcbc15907bd043de25.jpg",
+    "caption": "kerkimfalje",
+    "isFeatured": false,
+    "displayOrder": 123
+  }
+]

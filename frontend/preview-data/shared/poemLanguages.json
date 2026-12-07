@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Albanian",
+    "displayOrder": 0
+  },
+  {
+    "id": 2,
+    "name": "English",
+    "displayOrder": 1
+  },
+  {
+    "id": 3,
+    "name": "Macedonian",
+    "displayOrder": 2
+  },
+  {
+    "id": 4,
+    "name": "Montenegrin",
+    "displayOrder": 3
+  },
+  {
+    "id": 5,
+    "name": "Romanian",
+    "displayOrder": 4
+  },
+  {
+    "id": 6,
+    "name": "Serbian",
+    "displayOrder": 5
+  },
+  {
+    "id": 7,
+    "name": "Italian",
+    "displayOrder": 6
+  },
+  {
+    "id": 8,
+    "name": "Swedish",
+    "displayOrder": 7
+  },
+  {
+    "id": 9,
+    "name": "Greek",
+    "displayOrder": 8
+  },
+  {
+    "id": 10,
+    "name": "Russian",
+    "displayOrder": 9
+  },
+  {
+    "id": 11,
+    "name": "Romani",
+    "displayOrder": 10
+  },
+  {
+    "id": 12,
+    "name": "French",
+    "displayOrder": 11
+  },
+  {
+    "id": 13,
+    "name": "German",
+    "displayOrder": 12
+  },
+  {
+    "id": 14,
+    "name": "Hungarian",
+    "displayOrder": 13
+  },
+  {
+    "id": 15,
+    "name": "Bosnian",
+    "displayOrder": 14
+  },
+  {
+    "id": 16,
+    "name": "Slovenian",
+    "displayOrder": 15
+  }
+]

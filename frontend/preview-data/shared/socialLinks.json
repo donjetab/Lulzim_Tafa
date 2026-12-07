@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "label": "Lulzim Tafa",
+    "url": "https://en.wikipedia.org/wiki/Lulzim_Tafa",
+    "iconPath": "website",
+    "displayOrder": 0
+  },
+  {
+    "id": 2,
+    "label": "lulzim.tafa",
+    "url": "https://www.facebook.com/lulzim.tafa/",
+    "iconPath": "facebook",
+    "displayOrder": 1
+  },
+  {
+    "id": 3,
+    "label": "lulzimtafa.official",
+    "url": "https://www.instagram.com/lulzimtafa.official/",
+    "iconPath": "instagram",
+    "displayOrder": 2
+  },
+  {
+    "id": 4,
+    "label": "Lulzim Tafa",
+    "url": "https://linkedin.com/in/lulzim-tafa-a5b4362b7",
+    "iconPath": "linkedin",
+    "displayOrder": 3
+  }
+]

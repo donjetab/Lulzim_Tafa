@@ -1,0 +1,497 @@
+[
+  {
+    "key": "about.eyebrow",
+    "languageCode": "sq",
+    "value": "Rreth autorit"
+  },
+  {
+    "key": "about.galleryEyebrow",
+    "languageCode": "sq",
+    "value": "ARKIVI FOTOGRAFIK"
+  },
+  {
+    "key": "about.galleryTitle",
+    "languageCode": "sq",
+    "value": "Galeria"
+  },
+  {
+    "key": "about.glanceEyebrow",
+    "languageCode": "sq",
+    "value": "BIOGRAFI E SHKURTËR"
+  },
+  {
+    "key": "about.glanceTitle",
+    "languageCode": "sq",
+    "value": "Të dhëna biografike"
+  },
+  {
+    "key": "about.lifeTitle",
+    "languageCode": "sq",
+    "value": "Jeta e Lulzim Tafes"
+  },
+  {
+    "key": "about.readAllTestimonials",
+    "languageCode": "sq",
+    "value": "LEXO TË GJITHA VLERËSIMET"
+  },
+  {
+    "key": "about.seeAllGallery",
+    "languageCode": "sq",
+    "value": "SHIKO GALERINË"
+  },
+  {
+    "key": "about.testimonialsEyebrow",
+    "languageCode": "sq",
+    "value": "KRITIKA LETRARE"
+  },
+  {
+    "key": "about.testimonialsText",
+    "languageCode": "sq",
+    "value": "Vështrime kritike dhe vlerësime nga poetë, shkrimtarë e studiues të letërsisë."
+  },
+  {
+    "key": "about.testimonialsTitle",
+    "languageCode": "sq",
+    "value": "Të tjerët për Lulzim Tafën"
+  },
+  {
+    "key": "about.title",
+    "languageCode": "sq",
+    "value": "Lulzim Tafa"
+  },
+  {
+    "key": "awards.archiveLabel",
+    "languageCode": "sq",
+    "value": "Arkivi"
+  },
+  {
+    "key": "awards.archiveTitle",
+    "languageCode": "sq",
+    "value": "Vlerësime ndër vite"
+  },
+  {
+    "key": "awards.eyebrow",
+    "languageCode": "sq",
+    "value": "VLERA DHE KONTRIBUTI"
+  },
+  {
+    "key": "awards.intro",
+    "languageCode": "sq",
+    "value": "Çmime, dekorata dhe mirënjohje kombëtare e ndërkombëtare, të ndara për krijimtarinë letrare dhe kontributin e Lulzim Tafës në art dhe kulturë."
+  },
+  {
+    "key": "awards.title",
+    "languageCode": "sq",
+    "value": "Çmime dhe mirënjohje"
+  },
+  {
+    "key": "books.closeBook",
+    "languageCode": "sq",
+    "value": "Mbyll librin"
+  },
+  {
+    "key": "books.eyebrow",
+    "languageCode": "sq",
+    "value": "KRIJIMTARIA LETRARE"
+  },
+  {
+    "key": "books.libraryEyebrow",
+    "languageCode": "sq",
+    "value": "BIBLIOGRAFIA"
+  },
+  {
+    "key": "books.libraryText",
+    "languageCode": "sq",
+    "value": "Shfletoni botimet e Lulzim Tafës dhe njihuni me secilin libër, të dhënat e botimit dhe përkthimet në gjuhë të tjera."
+  },
+  {
+    "key": "books.libraryTitle",
+    "languageCode": "sq",
+    "value": "Të gjitha botimet"
+  },
+  {
+    "key": "books.text",
+    "languageCode": "sq",
+    "value": "Një vështrim mbi krijimtarinë poetike të Lulzim Tafës ndër vite, përmes botimeve në gjuhën shqipe dhe përkthimeve në gjuhë të tjera."
+  },
+  {
+    "key": "books.title",
+    "languageCode": "sq",
+    "value": "Rafti i librave"
+  },
+  {
+    "key": "books.yearToConfirm",
+    "languageCode": "sq",
+    "value": "Viti per konfirmim"
+  },
+  {
+    "key": "footer.credit",
+    "languageCode": "sq",
+    "value": "© 2026 LULZIM TAFA — Administruar nga Ardian Sallauka"
+  },
+  {
+    "key": "footer.description",
+    "languageCode": "sq",
+    "value": "Faqe e krijuar per te pasqyruar librat, dijen dhe profilin e tij te dalluar publik e akademik."
+  },
+  {
+    "key": "footer.navigation",
+    "languageCode": "sq",
+    "value": "Navigimi"
+  },
+  {
+    "key": "footer.stayInTouch",
+    "languageCode": "sq",
+    "value": "Na ndiqni"
+  },
+  {
+    "key": "footer.work",
+    "languageCode": "sq",
+    "value": "Vepra"
+  },
+  {
+    "key": "gallery.eyebrow",
+    "languageCode": "sq",
+    "value": "ARKIVI FOTOGRAFIK"
+  },
+  {
+    "key": "gallery.text",
+    "languageCode": "sq",
+    "value": "Një përmbledhje fotografish nga jeta, veprimtaria letrare, akademike dhe publike e Lulzim Tafës ndër vite."
+  },
+  {
+    "key": "gallery.title",
+    "languageCode": "sq",
+    "value": "Galeria fotografike"
+  },
+  {
+    "key": "home.booksText",
+    "languageCode": "sq",
+    "value": "Një përzgjedhje nga botimet e fundit të Lulzim Tafës, në gjuhën shqipe dhe në përkthim."
+  },
+  {
+    "key": "home.exploreBooks",
+    "languageCode": "sq",
+    "value": "Shfleto Librat"
+  },
+  {
+    "key": "home.explorePoetry",
+    "languageCode": "sq",
+    "value": "SHFLETO POEZITË"
+  },
+  {
+    "key": "home.featuredBooks",
+    "languageCode": "sq",
+    "value": "BOTIME"
+  },
+  {
+    "key": "home.intro",
+    "languageCode": "sq",
+    "value": "Hapesire autoriale kushtuar librave, poezise, mendimit publik dhe botes intelektuale te Lulzim Tafes"
+  },
+  {
+    "key": "home.latestBooks",
+    "languageCode": "sq",
+    "value": "Librat e fundit"
+  },
+  {
+    "key": "home.latestNews",
+    "languageCode": "sq",
+    "value": "Lajmet e fundit"
+  },
+  {
+    "key": "home.newsText",
+    "languageCode": "sq",
+    "value": "Aktivitete letrare, paraqitje në media, promovime librash dhe ngjarje nga veprimtaria e Lulzim Tafës."
+  },
+  {
+    "key": "home.newsTitle",
+    "languageCode": "sq",
+    "value": "Lajme & Perditesime"
+  },
+  {
+    "key": "home.poemFromCollection",
+    "languageCode": "sq",
+    "value": "From the Collection"
+  },
+  {
+    "key": "home.poetryEyebrow",
+    "languageCode": "sq",
+    "value": "NGA KRIJIMTARIA POETIKE"
+  },
+  {
+    "key": "home.poetryText",
+    "languageCode": "sq",
+    "value": "Poezia zë një vend të veçantë në krijimtarinë letrare të Lulzim Tafës. Këtu mund të lexoni një përzgjedhje të poezive të tij, nga botimet e hershme deri te krijimet më të fundit."
+  },
+  {
+    "key": "home.poetryTitle",
+    "languageCode": "sq",
+    "value": "Nëpër vargjet e Lulzim Tafës"
+  },
+  {
+    "key": "home.quote",
+    "languageCode": "sq",
+    "value": "\"Poezia është si Toka, veç pak më e madhe.\""
+  },
+  {
+    "key": "home.quoteEyebrow",
+    "languageCode": "sq",
+    "value": "ZËRI I POETIT"
+  },
+  {
+    "key": "home.quoteWatermark",
+    "languageCode": "sq",
+    "value": "Literaturë"
+  },
+  {
+    "key": "home.readPoetry",
+    "languageCode": "sq",
+    "value": "Lexo Poezi"
+  },
+  {
+    "key": "home.subtitle",
+    "languageCode": "sq",
+    "value": "Nje ze i formuar nga dija, letersia dhe mendimi publik."
+  },
+  {
+    "key": "home.viewAllBooks",
+    "languageCode": "sq",
+    "value": "SHIKO TË GJITHË LIBRAT"
+  },
+  {
+    "key": "home.viewAllNews",
+    "languageCode": "sq",
+    "value": "SHIKO TË GJITHA LAJMET"
+  },
+  {
+    "key": "language.label",
+    "languageCode": "sq",
+    "value": "Gjuha"
+  },
+  {
+    "key": "language.switchTo",
+    "languageCode": "sq",
+    "value": "Ndrysho gjuhen"
+  },
+  {
+    "key": "location",
+    "languageCode": "sq",
+    "value": "Prishtina, Kosovo"
+  },
+  {
+    "key": "logo",
+    "languageCode": "sq",
+    "value": "Lulzim Tafa"
+  },
+  {
+    "key": "nav.about",
+    "languageCode": "sq",
+    "value": "Rreth"
+  },
+  {
+    "key": "nav.awards",
+    "languageCode": "sq",
+    "value": "Cmimet"
+  },
+  {
+    "key": "nav.biography",
+    "languageCode": "sq",
+    "value": "Biografia"
+  },
+  {
+    "key": "nav.books",
+    "languageCode": "sq",
+    "value": "Librat"
+  },
+  {
+    "key": "nav.gallery",
+    "languageCode": "sq",
+    "value": "Galeria"
+  },
+  {
+    "key": "nav.home",
+    "languageCode": "sq",
+    "value": "Ballina"
+  },
+  {
+    "key": "nav.interviews",
+    "languageCode": "sq",
+    "value": "Intervista"
+  },
+  {
+    "key": "nav.news",
+    "languageCode": "sq",
+    "value": "Lajme"
+  },
+  {
+    "key": "nav.newsInterviews",
+    "languageCode": "sq",
+    "value": "Lajme & Intervista"
+  },
+  {
+    "key": "nav.othersAbout",
+    "languageCode": "sq",
+    "value": "Te tjeret per LT"
+  },
+  {
+    "key": "nav.poetry",
+    "languageCode": "sq",
+    "value": "Poezia"
+  },
+  {
+    "key": "nav.poetryHouse",
+    "languageCode": "sq",
+    "value": "Shtepia e Poezise"
+  },
+  {
+    "key": "nav.videoPoetry",
+    "languageCode": "sq",
+    "value": "Poezi video"
+  },
+  {
+    "key": "nav.writtenPoetry",
+    "languageCode": "sq",
+    "value": "Poezi e shkruar"
+  },
+  {
+    "key": "news.clear",
+    "languageCode": "sq",
+    "value": "Pastro"
+  },
+  {
+    "key": "news.empty",
+    "languageCode": "sq",
+    "value": "Nuk u gjet asnjë lajm."
+  },
+  {
+    "key": "news.emptyMedia",
+    "languageCode": "sq",
+    "value": "Nuk u gjet asnje media."
+  },
+  {
+    "key": "news.externalSourceLabel",
+    "languageCode": "sq",
+    "value": "Burim i jashtëm"
+  },
+  {
+    "key": "news.eyebrow",
+    "languageCode": "sq",
+    "value": "AKTUALITET"
+  },
+  {
+    "key": "news.openMediaPage",
+    "languageCode": "sq",
+    "value": "Hap faqen mediatike për Lulzim Tafën"
+  },
+  {
+    "key": "news.searchMedia",
+    "languageCode": "sq",
+    "value": "Kërko media"
+  },
+  {
+    "key": "news.searchMediaPlaceholder",
+    "languageCode": "sq",
+    "value": "Kerko sipas emrit te medias ose domenit"
+  },
+  {
+    "key": "news.searchNews",
+    "languageCode": "sq",
+    "value": "Kërko"
+  },
+  {
+    "key": "news.searchNewsPlaceholder",
+    "languageCode": "sq",
+    "value": "Kërko sipas titullit, temës ose burimit"
+  },
+  {
+    "key": "news.sourcesLabel",
+    "languageCode": "sq",
+    "value": "Burimet"
+  },
+  {
+    "key": "news.sourcesTitle",
+    "languageCode": "sq",
+    "value": "Lexoni këtë lajm nga burime të tjera"
+  },
+  {
+    "key": "news.text",
+    "languageCode": "sq",
+    "value": "Aktivitete letrare, promovime librash, intervista dhe paraqitje në media nga veprimtaria letrare dhe publike e Lulzim Tafës."
+  },
+  {
+    "key": "news.title",
+    "languageCode": "sq",
+    "value": "Lajme dhe intervista"
+  },
+  {
+    "key": "poetry.all",
+    "languageCode": "sq",
+    "value": "Të gjitha"
+  },
+  {
+    "key": "poetry.clearSearch",
+    "languageCode": "sq",
+    "value": "Pastro kërkimin"
+  },
+  {
+    "key": "poetry.empty",
+    "languageCode": "sq",
+    "value": "Nuk u gjet asnjë poezi"
+  },
+  {
+    "key": "poetry.eyebrow",
+    "languageCode": "sq",
+    "value": "KRIJIMTARIA POETIKE"
+  },
+  {
+    "key": "poetry.readPoem",
+    "languageCode": "sq",
+    "value": " POEZIA"
+  },
+  {
+    "key": "poetry.searchLabel",
+    "languageCode": "sq",
+    "value": " "
+  },
+  {
+    "key": "poetry.searchPlaceholder",
+    "languageCode": "sq",
+    "value": "Kërko sipas titullit"
+  },
+  {
+    "key": "poetry.seeMore",
+    "languageCode": "sq",
+    "value": "Shiko më shumë"
+  },
+  {
+    "key": "poetry.text",
+    "languageCode": "sq",
+    "value": "Poezi nga krijimtaria e Lulzim Tafës, në gjuhën origjinale dhe në përkthime të gjuhëve të ndryshme. Njihuni me vargjet e tij përmes leximit dhe interpretimeve artistike."
+  },
+  {
+    "key": "poetry.title",
+    "languageCode": "sq",
+    "value": "Poezi nga Lulzim Tafa"
+  },
+  {
+    "key": "poetry.videoEmpty",
+    "languageCode": "sq",
+    "value": "Video të poezisë jane gati për t'u shtuar."
+  },
+  {
+    "key": "poetry.videoText",
+    "languageCode": "sq",
+    "value": "Përzgjedhje nga krijimtaria e Lulzim Tafës, e sjellë përmes formave të ndryshme të interpretimit artistik."
+  },
+  {
+    "key": "poetry.videoTitle",
+    "languageCode": "sq",
+    "value": "Vargje në video"
+  },
+  {
+    "key": "subtitle",
+    "languageCode": "sq",
+    "value": "Poet, shkrimtar dhe akademik"
+  }
+]
