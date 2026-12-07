@@ -1,0 +1,497 @@
+.honours-page {
+  position: relative;
+  isolation: isolate;
+  color: var(--navy);
+}
+
+.honours-page::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 auto;
+  height: clamp(24rem, 45vw, 42rem);
+  background:
+    radial-gradient(ellipse at 6% 12%, rgb(185 138 74 / 14%), transparent 55%),
+    radial-gradient(ellipse at 95% 35%, rgb(185 138 74 / 12%), transparent 56%);
+  mask-image: linear-gradient(#000, transparent);
+  pointer-events: none;
+  content: '';
+}
+
+.honours-shell {
+  width: min(calc(100% - clamp(2.25rem, 10vw, 8rem)), 1200px);
+  margin-inline: auto;
+}
+
+.honours-header {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(2.8rem, 6vw, 4.5rem) 1.25rem clamp(1.75rem, 4vw, 2.95rem);
+  text-align: center;
+}
+
+.honours-header h1 {
+  position: relative;
+  margin: 0.7rem 0;
+  font: 600 clamp(2.65rem, 5.5vw, 4.5rem)/1.02 var(--display);
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.honour-meta {
+  color: var(--gold-dark);
+  font: 600 0.66rem/1.5 var(--sans);
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.honours-header .honour-meta {
+  margin: 0;
+}
+
+.honours-rule {
+  display: block;
+  width: 45px;
+  height: 1px;
+  margin: 1rem auto 1.2rem;
+  background: var(--gold);
+}
+
+.honours-intro {
+  max-width: 550px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 0.93rem;
+  line-height: 1.65;
+  text-wrap: balance;
+}
+
+.honours-laurel {
+  position: absolute;
+  top: 0.9rem;
+  width: clamp(105px, 14vw, 200px);
+  height: clamp(150px, 17vw, 245px);
+  color: var(--gold-dark);
+  opacity: 0.1;
+  pointer-events: none;
+}
+
+.honours-laurel.is-left {
+  left: 7%;
+  transform: rotate(-14deg);
+}
+
+.honours-laurel.is-right {
+  right: 7%;
+  transform: scaleX(-1) rotate(-14deg);
+}
+
+.honours-featured {
+  padding-top: 1rem;
+  padding-bottom: clamp(3rem, 6vw, 4.5rem);
+}
+
+.honours-section-label {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0 0 1.65rem;
+  text-align: center;
+}
+
+.honours-section-label::before,
+.honours-section-label::after {
+  flex: 1;
+  height: 1px;
+  background: rgb(185 138 74 / 30%);
+  content: '';
+}
+
+.honours-featured-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.85rem, 2.7vw, 2.1rem);
+}
+
+.honour-plaque {
+  --plaque-accent: var(--gold-dark);
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  min-height: 390px;
+  padding: clamp(1.85rem, 3.5vw, 2.5rem) clamp(1rem, 2.5vw, 1.7rem) 1.85rem;
+  border: 1px solid #b98a4a99;
+  border-radius: 2px;
+  color: var(--navy);
+  background:
+    radial-gradient(ellipse at 50% 0, #fffdf5, transparent 75%),
+    linear-gradient(145deg, #f8efd9, #eaddc1);
+  box-shadow: 0 13px 30px #6b4e2920, 0 2px 5px #6b4e2910;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 260ms ease, box-shadow 260ms ease;
+}
+
+.honour-plaque[data-theme='navy'] {
+  --plaque-accent: #f0d3a0;
+  color: #f9efde;
+  background: radial-gradient(ellipse at 100% 100%, #2b404d, transparent 75%), linear-gradient(145deg, #142331, #07111d);
+}
+
+.honour-plaque[data-theme='bronze'] {
+  --plaque-accent: #ffdfa8;
+  color: #fff5e5;
+  background: radial-gradient(ellipse at 85% 0, #99774f, transparent 70%), linear-gradient(125deg, #624934, #785a3b, #654a34);
+}
+
+.honour-plaque:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 21px 35px #392a252c;
+}
+
+.honour-plaque::before,
+.honour-plaque::after {
+  position: absolute;
+  pointer-events: none;
+  content: '';
+}
+
+.honour-plaque::before {
+  inset: 9px;
+  border: 1px solid currentColor;
+  opacity: 0.17;
+}
+
+.honour-plaque::after {
+  inset: 14px;
+  border: 1px solid #b98a4a28;
+}
+
+.honour-corner {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border: solid var(--gold);
+  pointer-events: none;
+}
+
+.honour-corner.corner-tl {
+  inset: 9px auto auto 9px;
+  border-width: 1px 0 0 1px;
+}
+
+.honour-corner.corner-tr {
+  inset: 9px 9px auto auto;
+  border-width: 1px 1px 0 0;
+}
+
+.honour-corner.corner-bl {
+  inset: auto auto 9px 9px;
+  border-width: 0 0 1px 1px;
+}
+
+.honour-corner.corner-br {
+  inset: auto 9px 9px auto;
+  border-width: 0 1px 1px 0;
+}
+
+.honour-emblem {
+  display: grid;
+  place-items: center;
+  width: clamp(70px, 9vw, 110px);
+  height: clamp(70px, 9vw, 110px);
+  color: var(--plaque-accent, var(--gold-dark));
+}
+
+.honour-emblem svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 2px 1px #63451f22);
+}
+
+.honour-plaque-rule {
+  width: 30px;
+  height: 1px;
+  margin-top: 0.6rem;
+  background: currentColor;
+  opacity: 0.3;
+}
+
+.honour-plaque-title {
+  margin-block: 0.75rem 0.55rem;
+  font: 600 clamp(1.55rem, 2.5vw, 2.12rem)/1.06 var(--display);
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.honour-plaque-description {
+  font: italic 500 clamp(1.05rem, 1.7vw, 1.23rem)/1.35 var(--serif);
+  overflow-wrap: anywhere;
+}
+
+.honour-plaque .honour-meta {
+  margin-top: auto;
+  padding-top: 0.9rem;
+  color: var(--plaque-accent);
+}
+
+.honour-plaque-action {
+  display: inline-block;
+  margin-top: 0.9rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid rgb(185 138 74 / 52%);
+  color: var(--plaque-accent, var(--gold-dark));
+  font: 600 0.62rem/1.45 var(--sans);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.honours-archive {
+  padding-bottom: clamp(3.75rem, 8vw, 5.4rem);
+}
+
+.honours-archive-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.9rem 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgb(185 138 74 / 40%);
+}
+
+.honours-archive-header p {
+  margin: 0;
+}
+
+.honours-archive-header h2 {
+  margin: 0.45rem 0 0;
+  font: 600 clamp(2.05rem, 4vw, 3.1rem)/1.1 var(--display);
+}
+
+.honours-archive-header select {
+  min-height: 42px;
+  padding: 0.55rem 0.8rem;
+  border: 1px solid rgb(185 138 74 / 55%);
+  border-radius: 0;
+  background: rgb(255 249 238 / 45%);
+  color: #624b32;
+  font: 500 0.75rem/1.4 var(--sans);
+}
+
+.honours-archive ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.honour-row {
+  display: grid;
+  grid-template-columns: minmax(3.75rem, 5rem) 70px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(0.75rem, 2.15vw, 1.55rem);
+  width: 100%;
+  padding: clamp(1.15rem, 2.4vw, 1.55rem) 0;
+  border: 0;
+  border-bottom: 1px solid rgb(185 138 74 / 30%);
+  color: var(--navy);
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  transition: background 200ms ease;
+}
+
+.honour-row:hover {
+  background: rgb(255 249 238 / 60%);
+}
+
+.honour-row-year {
+  color: var(--gold-dark);
+  font: italic 600 clamp(1.35rem, 3vw, 2.12rem)/1.05 var(--serif);
+  overflow-wrap: anywhere;
+}
+
+.honour-row .honour-emblem {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+}
+
+.honour-row-copy {
+  display: grid;
+  min-width: 0;
+  gap: 0.35rem;
+}
+
+.honour-row-title {
+  font: 600 clamp(1.45rem, 2.5vw, 1.95rem)/1.12 var(--display);
+  overflow-wrap: anywhere;
+}
+
+.honour-row-description {
+  color: var(--muted);
+  font: 400 0.87rem/1.6 var(--sans);
+  overflow-wrap: anywhere;
+}
+
+.honour-row-arrow {
+  color: var(--gold-dark);
+  font-size: 1.2rem;
+}
+
+.honours-status {
+  margin-block: 2rem 4rem;
+  text-align: center;
+}
+
+.honours-page :is(button, select, a):focus-visible {
+  outline: 2px solid var(--gold-dark);
+  outline-offset: 4px;
+}
+
+@media (max-width: 800px) {
+  .honours-laurel {
+    opacity: 0.07;
+  }
+
+  .honour-plaque {
+    min-height: 350px;
+  }
+
+  .honour-row {
+    grid-template-columns: minmax(3rem, 4rem) 55px minmax(0, 1fr) auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .honours-laurel {
+    display: none;
+  }
+
+  .honours-featured-grid {
+    max-width: 390px;
+    margin-inline: auto;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .honour-plaque {
+    min-height: 320px;
+  }
+
+  .honours-archive-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .honour-row {
+    grid-template-columns: 2.7rem 38px minmax(0, 1fr) auto;
+    gap: 0.55rem;
+  }
+
+  .honour-row-year {
+    font-size: 1.3rem;
+  }
+
+  .honour-row-description {
+    font-size: 0.79rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .honour-plaque,
+  .honour-row {
+    transition: none;
+  }
+
+  .honour-plaque:hover {
+    transform: none;
+  }
+}
+
+.honours-featured-grid[data-count='2'] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.honours-featured-grid[data-count='1'] {
+  grid-template-columns: minmax(0, 32rem);
+  justify-content: center;
+}
+
+@media (min-width: 801px) {
+  .honours-featured-grid[data-count='3'] {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    grid-template-rows: 1fr 1fr;
+    gap: 1.25rem;
+  }
+
+  .honours-featured-grid[data-count='3'] .honour-plaque:first-child {
+    grid-row: span 2;
+    justify-content: center;
+    min-height: 32rem;
+    padding: clamp(2.25rem, 4vw, 4rem);
+  }
+
+  .honours-featured-grid[data-count='3'] .honour-plaque:first-child .honour-emblem {
+    width: clamp(7.5rem, 12vw, 10rem);
+    height: clamp(7.5rem, 12vw, 10rem);
+  }
+
+  .honours-featured-grid[data-count='3'] .honour-plaque:first-child .honour-plaque-title {
+    font-size: clamp(1.95rem, 3.2vw, 2.8rem);
+    line-height: 1.1;
+  }
+
+  .honours-featured-grid[data-count='3'] .honour-plaque:first-child .honour-meta {
+    margin-top: 0;
+  }
+
+  .honours-featured-grid[data-count='3'] .honour-plaque:not(:first-child) {
+    display: grid;
+    grid-template-columns: clamp(3.9rem, 7vw, 6.4rem) minmax(0, 1fr);
+    align-content: center;
+    justify-items: start;
+    gap: 0.42rem 1rem;
+    min-height: 15.25rem;
+    padding: 1.75rem clamp(1.35rem, 2.5vw, 2.5rem);
+    text-align: left;
+  }
+
+  .honours-featured-grid[data-count='3'] .honour-plaque:not(:first-child) .honour-emblem {
+    grid-row: 1 / span 4;
+    align-self: center;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  .honours-featured-grid[data-count='3'] .honour-plaque:not(:first-child) .honour-plaque-rule {
+    display: none;
+  }
+
+  .honours-featured-grid[data-count='3'] .honour-plaque:not(:first-child) :is(.honour-plaque-title, .honour-plaque-description, .honour-meta, .honour-plaque-action) {
+    grid-column: 2;
+    margin: 0;
+    padding-top: 0;
+    text-wrap: initial;
+  }
+
+  .honours-featured-grid[data-count='3'] .honour-plaque:not(:first-child) .honour-plaque-action {
+    margin-top: 0.35rem;
+  }
+}
+
+@media (max-width: 800px) {
+  .honours-featured-grid[data-count='3'] {
+    max-width: 38rem;
+    margin-inline: auto;
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .honours-featured-grid[data-count='2'] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

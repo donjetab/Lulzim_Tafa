@@ -1,0 +1,236 @@
+.manuscript-reader {
+  width: min(100%, 1120px);
+  margin-inline: auto;
+  padding: clamp(1.85rem, 4vw, 3.1rem) clamp(1.25rem, 6vw, 5rem) clamp(3.4rem, 7vw, 5rem);
+}
+
+.manuscript-reader-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem 1.25rem;
+}
+
+.manuscript-reader-nav {
+  margin-bottom: clamp(1.8rem, 5vw, 3.1rem);
+}
+
+.manuscript-reader-label,
+.manuscript-reader-link {
+  color: var(--gold-dark);
+  font: 500 0.69rem/1.5 var(--sans);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.manuscript-reader-label {
+  margin: 0;
+}
+
+.manuscript-reader-link {
+  padding: 0.65rem 0;
+  border-bottom: 1px solid transparent;
+  text-decoration: none;
+}
+
+a.manuscript-reader-link:hover {
+  border-color: var(--gold);
+}
+
+.manuscript-reader-link:focus-visible {
+  outline: 2px solid var(--gold-dark);
+  outline-offset: 4px;
+}
+
+.manuscript-reader-status {
+  margin: 3rem auto;
+  text-align: center;
+}
+
+.manuscript-sheet {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(100%, 680px);
+  min-height: 590px;
+  margin-inline: auto;
+  padding: clamp(2.65rem, 7vw, 5.3rem) clamp(1.6rem, 7vw, 5.5rem) 1.9rem;
+  border: 1px solid #ae8a5755;
+  background:
+    radial-gradient(ellipse at 5% 0, #bd975b22, transparent 40%),
+    radial-gradient(ellipse at 100% 100%, #b18b541c, transparent 48%),
+    linear-gradient(125deg, #fff9eb, #f3e5ca);
+  box-shadow: inset 0 0 24px #a17b4618, 5px 5px 0 #e2d1b2, 6px 6px 0 #bda57c88,
+    10px 10px 0 #eee1c9, 11px 11px 0 #bda57c55, 16px 24px 35px #70502e24;
+  text-align: center;
+}
+
+.manuscript-sheet::before,
+.manuscript-sheet::after {
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  content: '';
+}
+
+.manuscript-sheet::before {
+  inset: 13px;
+  border: 1px solid #aa87553b;
+}
+
+.manuscript-sheet::after {
+  inset: 0;
+  background: repeating-linear-gradient(97deg, transparent 0 5px, #a17b4608 5px 6px);
+}
+
+.manuscript-ornament {
+  margin-top: 1.35rem;
+  color: var(--gold-dark);
+  font: 2.25rem/1 Georgia, serif;
+}
+
+.manuscript-sheet h1 {
+  max-width: 100%;
+  margin: 0.85rem 0;
+  color: #292821;
+  font: 600 clamp(2.25rem, 5vw, 3.63rem)/1.1 var(--serif);
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.manuscript-rule {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0.9rem 0;
+  color: var(--gold);
+}
+
+.manuscript-rule::before,
+.manuscript-rule::after {
+  width: 42px;
+  height: 1px;
+  background: #a17b4666;
+  content: '';
+}
+
+.manuscript-rule span {
+  width: 7px;
+  height: 7px;
+  border: 1px solid currentColor;
+  transform: rotate(45deg);
+}
+
+.manuscript-verses {
+  width: 100%;
+  min-width: 0;
+  margin: 1.85rem 0 2.75rem;
+  color: #423629;
+  font: italic 500 clamp(1.38rem, 3vw, 1.75rem)/1.65 var(--serif);
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.manuscript-author {
+  margin: 0 0 1.85rem;
+}
+
+.manuscript-folio {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  width: 100%;
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid #a17b4633;
+  color: var(--gold-dark);
+  font: 500 0.6rem/1.5 var(--sans);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 600px) {
+  .manuscript-reader {
+    padding: 1rem clamp(0.85rem, 4vw, 1.35rem) 3.25rem;
+  }
+
+  .manuscript-reader-nav {
+    margin-bottom: 1.25rem;
+  }
+
+  .manuscript-reader-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .manuscript-reader-link,
+  .manuscript-reader-nav .manuscript-reader-label {
+    font-size: 0.62rem;
+    letter-spacing: 0.08em;
+  }
+
+  .manuscript-sheet {
+    min-height: 0;
+    padding: 2.35rem clamp(1rem, 5vw, 1.75rem) 1.35rem;
+    box-shadow: inset 0 0 18px #a17b4618, 3px 4px 0 #e2d1b2,
+      4px 5px 0 #bda57c88, 7px 8px 0 #eee1c9, 9px 16px 24px #70502e24;
+  }
+
+  .manuscript-sheet::before {
+    inset: 9px;
+  }
+
+  .manuscript-sheet h1 {
+    font-size: clamp(1.95rem, 8.5vw, 2.85rem);
+  }
+
+  .manuscript-ornament {
+    margin-top: 0.95rem;
+    font-size: 1.85rem;
+  }
+
+  .manuscript-rule {
+    margin-block: 0.55rem;
+  }
+
+  .manuscript-verses {
+    margin: 1.2rem 0 1.75rem;
+    font-size: clamp(1.22rem, 4.8vw, 1.48rem);
+    line-height: 1.52;
+  }
+
+  .manuscript-author {
+    margin-bottom: 1.25rem;
+  }
+
+  .manuscript-folio {
+    padding-top: 0.75rem;
+  }
+
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .manuscript-reader {
+    padding-inline: clamp(1.75rem, 5vw, 3rem);
+  }
+
+  .manuscript-sheet {
+    min-height: 510px;
+    padding-inline: clamp(2rem, 6vw, 3.75rem);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .manuscript-sheet {
+    animation: manuscript-appear 450ms ease both;
+  }
+
+  @keyframes manuscript-appear {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: none; }
+  }
+}

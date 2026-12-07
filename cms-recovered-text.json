@@ -1,0 +1,749 @@
+[
+  {
+    "table": "site",
+    "id": 2,
+    "key": "subtitle",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Akademik & Autor",
+    "value": "Poet, shkrimtar dhe akademik"
+  },
+  {
+    "table": "site",
+    "id": 27,
+    "key": "home.featuredBooks",
+    "lang": "en",
+    "field": "value",
+    "expected": "Featured books",
+    "value": "PUBLICATIONS"
+  },
+  {
+    "table": "site",
+    "id": 29,
+    "key": "home.booksText",
+    "lang": "en",
+    "field": "value",
+    "expected": "The first reading of the site should happen visually. Covers, titles, and concise descriptions need room to breathe.",
+    "value": "A selection of Lulzim Tafa’s recent publications, in Albanian and in translation."
+  },
+  {
+    "table": "site",
+    "id": 31,
+    "key": "home.poetryEyebrow",
+    "lang": "en",
+    "field": "value",
+    "expected": "Poetry & Creative Works",
+    "value": "FROM HIS POETIC WORKS"
+  },
+  {
+    "table": "site",
+    "id": 32,
+    "key": "home.poetryTitle",
+    "lang": "en",
+    "field": "value",
+    "expected": "A Poetic Voice Shaped by Memory, Silence, and Reflection",
+    "value": "Through the Verse of Lulzim Tafa"
+  },
+  {
+    "table": "site",
+    "id": 33,
+    "key": "home.poetryText",
+    "lang": "en",
+    "field": "value",
+    "expected": "Lulzim Tafa's poetry moves between personal memory, collective experience, and the quiet tension of human existence.",
+    "value": "Poetry holds a special place in Lulzim Tafa’s literary work. Here you can explore a selection of his poems, from his early publications to his most recent writings."
+  },
+  {
+    "table": "site",
+    "id": 35,
+    "key": "home.quote",
+    "lang": "en",
+    "field": "value",
+    "expected": "\"Literature is not merely written - it is lived, examined, and questioned.\"",
+    "value": "\"Poetry is like the Earth, just a little bigger.”"
+  },
+  {
+    "table": "site",
+    "id": 36,
+    "key": "home.latestNews",
+    "lang": "en",
+    "field": "value",
+    "expected": "Latest News",
+    "value": "LATEST"
+  },
+  {
+    "table": "site",
+    "id": 37,
+    "key": "home.newsTitle",
+    "lang": "en",
+    "field": "value",
+    "expected": "News & Updates",
+    "value": "News and Interviews"
+  },
+  {
+    "table": "site",
+    "id": 42,
+    "key": "books.libraryEyebrow",
+    "lang": "en",
+    "field": "value",
+    "expected": "Library",
+    "value": "BIBLIOGRAPHY"
+  },
+  {
+    "table": "site",
+    "id": 43,
+    "key": "books.libraryTitle",
+    "lang": "en",
+    "field": "value",
+    "expected": "All Books",
+    "value": "All Publications"
+  },
+  {
+    "table": "site",
+    "id": 44,
+    "key": "books.libraryText",
+    "lang": "en",
+    "field": "value",
+    "expected": "Ordered by publication year, with undated editions kept at the end until their years are confirmed.",
+    "value": "Browse Lulzim Tafa’s published works and discover more about each book, its publication history and translated editions."
+  },
+  {
+    "table": "site",
+    "id": 47,
+    "key": "poetry.eyebrow",
+    "lang": "en",
+    "field": "value",
+    "expected": "Poetry",
+    "value": "POETIC WORKS"
+  },
+  {
+    "table": "site",
+    "id": 48,
+    "key": "poetry.title",
+    "lang": "en",
+    "field": "value",
+    "expected": "A World of Poetry, Memory and Reflection",
+    "value": "Poetry by Lulzim Tafa"
+  },
+  {
+    "table": "site",
+    "id": 49,
+    "key": "poetry.text",
+    "lang": "en",
+    "field": "value",
+    "expected": "Selected poems, translations, and fragments arranged as paper notes from a literary archive.",
+    "value": "A collection of Lulzim Tafa’s poems in their original language and in translation. Discover his poetry through written verse and artistic recitations."
+  },
+  {
+    "table": "site",
+    "id": 54,
+    "key": "poetry.empty",
+    "lang": "en",
+    "field": "value",
+    "expected": "No poems found by that title.",
+    "value": "No poems found."
+  },
+  {
+    "table": "site",
+    "id": 56,
+    "key": "poetry.videoTitle",
+    "lang": "en",
+    "field": "value",
+    "expected": "Poems in Video",
+    "value": "Verse on Screen"
+  },
+  {
+    "table": "site",
+    "id": 57,
+    "key": "poetry.videoText",
+    "lang": "en",
+    "field": "value",
+    "expected": "Selected recordings and video poems will be collected here.",
+    "value": "A selection of Lulzim Tafa’s poetry presented through different forms of artistic expression."
+  },
+  {
+    "table": "site",
+    "id": 59,
+    "key": "news.eyebrow",
+    "lang": "en",
+    "field": "value",
+    "expected": "News & Interviews",
+    "value": "LATEST UPDATES"
+  },
+  {
+    "table": "site",
+    "id": 60,
+    "key": "news.title",
+    "lang": "en",
+    "field": "value",
+    "expected": "News and Interviews",
+    "value": "News and Interviews"
+  },
+  {
+    "table": "site",
+    "id": 61,
+    "key": "news.text",
+    "lang": "en",
+    "field": "value",
+    "expected": "Here you can find news, interviews, and updates regarding Lulzim Tafa's activities.",
+    "value": "Literary events, book launches, interviews and media appearances from Lulzim Tafa’s literary and public life."
+  },
+  {
+    "table": "site",
+    "id": 62,
+    "key": "news.searchNews",
+    "lang": "en",
+    "field": "value",
+    "expected": "Search news",
+    "value": "Search"
+  },
+  {
+    "table": "site",
+    "id": 64,
+    "key": "news.searchNewsPlaceholder",
+    "lang": "en",
+    "field": "value",
+    "expected": "Search by title, topic, or source",
+    "value": "Search by title, topic or source"
+  },
+  {
+    "table": "site",
+    "id": 65,
+    "key": "news.searchMediaPlaceholder",
+    "lang": "en",
+    "field": "value",
+    "expected": "Search by media name or domain",
+    "value": "Search by title, topic or source"
+  },
+  {
+    "table": "site",
+    "id": 70,
+    "key": "footer.description",
+    "lang": "en",
+    "field": "value",
+    "expected": "A homepage designed to reflect books, scholarship, and an unmistakably academic public profile.",
+    "value": "The official website of poet, writer and academic Lulzim Tafa. His literary works, publications and activities over the years."
+  },
+  {
+    "table": "site",
+    "id": 78,
+    "key": "subtitle",
+    "lang": "en",
+    "field": "value",
+    "expected": "Academic & Author",
+    "value": "Poet, Writer and Academic"
+  },
+  {
+    "table": "site",
+    "id": 89,
+    "key": "about.title",
+    "lang": "en",
+    "field": "value",
+    "expected": "A life shaped by Literature, Scholarship, and Public Thought",
+    "value": "Lulzim Tafa"
+  },
+  {
+    "table": "site",
+    "id": 91,
+    "key": "about.glanceTitle",
+    "lang": "en",
+    "field": "value",
+    "expected": "At a Glance",
+    "value": "Biographical Notes"
+  },
+  {
+    "table": "site",
+    "id": 92,
+    "key": "about.testimonialsEyebrow",
+    "lang": "en",
+    "field": "value",
+    "expected": "Testimonials & Recognition",
+    "value": "LITERARY CRITICISM"
+  },
+  {
+    "table": "site",
+    "id": 93,
+    "key": "about.testimonialsTitle",
+    "lang": "en",
+    "field": "value",
+    "expected": "Others About Lulzim Tafa",
+    "value": "On Lulzim Tafa"
+  },
+  {
+    "table": "site",
+    "id": 94,
+    "key": "about.testimonialsText",
+    "lang": "en",
+    "field": "value",
+    "expected": "Reflections from colleagues, readers, scholars, and public voices who have been inspired by his work and presence.",
+    "value": "Critical perspectives and commentaries by poets, writers and literary scholars."
+  },
+  {
+    "table": "site",
+    "id": 95,
+    "key": "about.readAllTestimonials",
+    "lang": "en",
+    "field": "value",
+    "expected": "Read All Testimonials",
+    "value": "READ ALL COMMENTARIES"
+  },
+  {
+    "table": "site",
+    "id": 96,
+    "key": "about.galleryEyebrow",
+    "lang": "en",
+    "field": "value",
+    "expected": "Moments and Public Life",
+    "value": "PHOTOGRAPHIC ARCHIVE"
+  },
+  {
+    "table": "site",
+    "id": 97,
+    "key": "about.galleryTitle",
+    "lang": "en",
+    "field": "value",
+    "expected": "Gallery Preview",
+    "value": "Gallery"
+  },
+  {
+    "table": "site",
+    "id": 98,
+    "key": "about.seeAllGallery",
+    "lang": "en",
+    "field": "value",
+    "expected": "See All Gallery",
+    "value": "VIEW GALLERY"
+  },
+  {
+    "table": "site",
+    "id": 124,
+    "key": "home.featuredBooks",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Libra te vecuar",
+    "value": "BOTIME"
+  },
+  {
+    "table": "site",
+    "id": 126,
+    "key": "home.booksText",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Leximi i pare i faqes duhet te ndodhe vizualisht. Kopertinat, titujt dhe pershkrimet e shkurtra kane nevoje per hapesire.",
+    "value": "Një përzgjedhje nga botimet e fundit të Lulzim Tafës, në gjuhën shqipe dhe në përkthim."
+  },
+  {
+    "table": "site",
+    "id": 127,
+    "key": "home.viewAllBooks",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Shiko te gjithe librat",
+    "value": "SHIKO TË GJITHË LIBRAT"
+  },
+  {
+    "table": "site",
+    "id": 128,
+    "key": "home.poetryEyebrow",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Poezi & Krijimtari",
+    "value": "NGA KRIJIMTARIA POETIKE"
+  },
+  {
+    "table": "site",
+    "id": 129,
+    "key": "home.poetryTitle",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Nje ze poetik i formuar nga kujtesa, heshtja dhe reflektimi",
+    "value": "Nëpër vargjet e Lulzim Tafës"
+  },
+  {
+    "table": "site",
+    "id": 130,
+    "key": "home.poetryText",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Poezia e Lulzim Tafes leviz mes kujteses personale, pervojes kolektive dhe tensionit te qete te ekzistences njerezore.",
+    "value": "Poezia zë një vend të veçantë në krijimtarinë letrare të Lulzim Tafës. Këtu mund të lexoni një përzgjedhje të poezive të tij, nga botimet e hershme deri te krijimet më të fundit."
+  },
+  {
+    "table": "site",
+    "id": 131,
+    "key": "home.explorePoetry",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Shfleto Poezine",
+    "value": "SHFLETO POEZITË"
+  },
+  {
+    "table": "site",
+    "id": 132,
+    "key": "home.quote",
+    "lang": "sq",
+    "field": "value",
+    "expected": "\"Letersia nuk shkruhet vetem - ajo jetohet, shqyrtohet dhe vihet ne pyetje.\"",
+    "value": "\"Poezia është si Toka, veç pak më e madhe.\""
+  },
+  {
+    "table": "site",
+    "id": 135,
+    "key": "home.viewAllNews",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Shiko te gjitha lajmet",
+    "value": "SHIKO TË GJITHA LAJMET"
+  },
+  {
+    "table": "site",
+    "id": 137,
+    "key": "about.title",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Jete e formuar nga letersia, dija dhe mendimi publik",
+    "value": "Lulzim Tafa"
+  },
+  {
+    "table": "site",
+    "id": 139,
+    "key": "about.glanceTitle",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Me nje shikim",
+    "value": "Të dhëna biografike"
+  },
+  {
+    "table": "site",
+    "id": 140,
+    "key": "about.testimonialsEyebrow",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Vleresime & Mirenjohje",
+    "value": "KRITIKA LETRARE"
+  },
+  {
+    "table": "site",
+    "id": 141,
+    "key": "about.testimonialsTitle",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Te tjerët për Lulzim Tafen",
+    "value": "Të tjerët për Lulzim Tafën"
+  },
+  {
+    "table": "site",
+    "id": 142,
+    "key": "about.testimonialsText",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Reflektime nga kolege, lexues, studiues dhe zera publik qe jane frymezuar nga puna dhe prania e tij.",
+    "value": "Vështrime kritike dhe vlerësime nga poetë, shkrimtarë e studiues të letërsisë."
+  },
+  {
+    "table": "site",
+    "id": 143,
+    "key": "about.readAllTestimonials",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Lexo te gjitha vleresimet",
+    "value": "LEXO TË GJITHA VLERËSIMET"
+  },
+  {
+    "table": "site",
+    "id": 144,
+    "key": "about.galleryEyebrow",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Momente dhe jete publike",
+    "value": "ARKIVI FOTOGRAFIK"
+  },
+  {
+    "table": "site",
+    "id": 146,
+    "key": "about.seeAllGallery",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Shiko gjithe galerine",
+    "value": "SHIKO GALERINË"
+  },
+  {
+    "table": "site",
+    "id": 147,
+    "key": "books.eyebrow",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Librat",
+    "value": "KRIJIMTARIA LETRARE"
+  },
+  {
+    "table": "site",
+    "id": 148,
+    "key": "books.title",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Biblioteka",
+    "value": "Rafti i librave"
+  },
+  {
+    "table": "site",
+    "id": 149,
+    "key": "books.text",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Biblioteke kronologjike e librave poetike dhe botimeve te perkthyera te Lulzim Tafes.",
+    "value": "Një vështrim mbi krijimtarinë poetike të Lulzim Tafës ndër vite, përmes botimeve në gjuhën shqipe dhe përkthimeve në gjuhë të tjera."
+  },
+  {
+    "table": "site",
+    "id": 150,
+    "key": "books.libraryEyebrow",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Biblioteka",
+    "value": "BIBLIOGRAFIA"
+  },
+  {
+    "table": "site",
+    "id": 151,
+    "key": "books.libraryTitle",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Të gjitha librat",
+    "value": "Të gjitha botimet"
+  },
+  {
+    "table": "site",
+    "id": 152,
+    "key": "books.libraryText",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Te renditura sipas vitit te botimit......",
+    "value": "Shfletoni botimet e Lulzim Tafës dhe njihuni me secilin libër, të dhënat e botimit dhe përkthimet në gjuhë të tjera."
+  },
+  {
+    "table": "site",
+    "id": 155,
+    "key": "poetry.eyebrow",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Poezia",
+    "value": "KRIJIMTARIA POETIKE"
+  },
+  {
+    "table": "site",
+    "id": 156,
+    "key": "poetry.title",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Bote e poezise, kujteses dhe reflektimit",
+    "value": "Poezi nga Lulzim Tafa"
+  },
+  {
+    "table": "site",
+    "id": 157,
+    "key": "poetry.text",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Poezi te zgjedhura, perkthime dhe fragmente te renditura si shenime letrare.",
+    "value": "Poezi nga krijimtaria e Lulzim Tafës, në gjuhën origjinale dhe në përkthime të gjuhëve të ndryshme. Njihuni me vargjet e tij përmes leximit dhe interpretimeve artistike."
+  },
+  {
+    "table": "site",
+    "id": 158,
+    "key": "poetry.searchLabel",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Kerko poezi",
+    "value": " "
+  },
+  {
+    "table": "site",
+    "id": 159,
+    "key": "poetry.searchPlaceholder",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Kerko sipas titullit",
+    "value": "Kërko sipas titullit"
+  },
+  {
+    "table": "site",
+    "id": 160,
+    "key": "poetry.clearSearch",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Pastro kerkimin",
+    "value": "Pastro kërkimin"
+  },
+  {
+    "table": "site",
+    "id": 161,
+    "key": "poetry.all",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Te gjitha",
+    "value": "Të gjitha"
+  },
+  {
+    "table": "site",
+    "id": 162,
+    "key": "poetry.empty",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Nuk u gjet asnje poezi me ate titull.",
+    "value": "Nuk u gjet asnjë poezi"
+  },
+  {
+    "table": "site",
+    "id": 163,
+    "key": "poetry.seeMore",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Shiko me shume poezi",
+    "value": "Shiko më shumë"
+  },
+  {
+    "table": "site",
+    "id": 164,
+    "key": "poetry.videoTitle",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Poezi ne video",
+    "value": "Vargje në video"
+  },
+  {
+    "table": "site",
+    "id": 165,
+    "key": "poetry.videoText",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Incizime dhe poezi video te zgjedhura do te mblidhen ketu.",
+    "value": "Përzgjedhje nga krijimtaria e Lulzim Tafës, e sjellë përmes formave të ndryshme të interpretimit artistik."
+  },
+  {
+    "table": "site",
+    "id": 166,
+    "key": "poetry.videoEmpty",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Videot e poezise jane gati per t'u shtuar.",
+    "value": "Video të poezisë jane gati për t'u shtuar."
+  },
+  {
+    "table": "site",
+    "id": 167,
+    "key": "news.eyebrow",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Lajme & Intervista",
+    "value": "AKTUALITET"
+  },
+  {
+    "table": "site",
+    "id": 168,
+    "key": "news.title",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Lajme, Intervista & Perditesime",
+    "value": "Lajme dhe intervista"
+  },
+  {
+    "table": "site",
+    "id": 169,
+    "key": "news.text",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Ketu mund te gjeni lajme, intervista dhe perditesime rreth aktiviteteve te Lulzim Tafes.",
+    "value": "Aktivitete letrare, promovime librash, intervista dhe paraqitje në media nga veprimtaria letrare dhe publike e Lulzim Tafës."
+  },
+  {
+    "table": "site",
+    "id": 170,
+    "key": "news.searchNews",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Kerko lajme",
+    "value": "Kërko"
+  },
+  {
+    "table": "site",
+    "id": 171,
+    "key": "news.searchMedia",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Kerko media",
+    "value": "Kërko media"
+  },
+  {
+    "table": "site",
+    "id": 172,
+    "key": "news.searchNewsPlaceholder",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Kerko sipas titullit, temes ose burimit",
+    "value": "Kërko sipas titullit, temës ose burimit"
+  },
+  {
+    "table": "site",
+    "id": 175,
+    "key": "news.openMediaPage",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Hap faqen mediatike per Lulzim Tafen",
+    "value": "Hap faqen mediatike për Lulzim Tafën"
+  },
+  {
+    "table": "site",
+    "id": 176,
+    "key": "news.empty",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Nuk u gjet asnje lajm per kerkimin tuaj.",
+    "value": "Nuk u gjet asnjë lajm."
+  },
+  {
+    "table": "site",
+    "id": 177,
+    "key": "news.emptyMedia",
+    "lang": "sq",
+    "field": "value",
+    "expected": "Nuk u gjet asnje media per kerkimin tuaj.",
+    "value": "Nuk u gjet asnje media."
+  },
+  {
+    "table": "sections",
+    "id": 1,
+    "key": "home.hero",
+    "lang": "en",
+    "field": "content",
+    "expected": "A warm editorial home for the literary work, public life, awards, interviews, and academic journey of Lulzim Tafa.",
+    "value": "Welcome to the official website of Lulzim Tafa, dedicated to his literary work, academic career and public life."
+  },
+  {
+    "table": "sections",
+    "id": 2,
+    "key": "home.hero",
+    "lang": "sq",
+    "field": "content",
+    "expected": "Një shtëpi editoriale e ngrohtë për veprën letrare, jetën publike, çmimet, intervistat dhe udhëtimin akademik të Lulzim Tafës.",
+    "value": "Mirë se vini në faqen zyrtare të Lulzim Tafës, kushtuar krijimtarisë së tij letrare, veprimtarisë akademike dhe jetës publike."
+  },
+  {
+    "table": "sections",
+    "id": 7,
+    "key": "about.quick-facts",
+    "lang": "en",
+    "field": "extraJson",
+    "expected": "[[\"Born\",\"1970, Lipjan\"],[\"Education\",\"University of Prishtina (LL.B & LL.M), State University of Sarajevo (PhD. Law)\"],[\"Rector\",\"AAB College, Prishtina 2012-2020\"],[\"Profession\",\"Poet, University Professor, Legal Scholar\"],[\"Fields of Work\",\"Poetry, Law, Human Rights, Education, Culture & Criminology\"],[\"Known For\",\"Literature in the service of peace, human rights advocacy, cultural and academic leadership\"],[\"Distinction\",\"Presidential Medal of Merit, Officer of Arts and Letters, Doctor of Literature and many more\"]]",
+    "value": "[[\"Place of Birth\",\"1970, Lipjan\"],[\"Education\",\"University of Prishtina (LL.B & LL.M), State University of Sarajevo (PhD. Law)\"],[\"Academic Career\",\"Rector, AAB College, Prishtina 2012-2020\"],[\"Profession\",\"Poet, University Professor, Legal Scholar\"],[\"Fields of Work\",\"Poetry, Law, Human Rights, Education, Culture & Criminology\"],[\"Literary Works\",\"Literature in the service of peace, human rights advocacy, cultural and academic leadership\"],[\"Awards and Honours\",\"Presidential Medal of Merit, Officer of Arts and Letters, Doctor of Literature and many more\"]]"
+  },
+  {
+    "table": "sections",
+    "id": 8,
+    "key": "about.quick-facts",
+    "lang": "sq",
+    "field": "extraJson",
+    "expected": "[[\"I Lindur\",\"1970, Lipjan\"],[\"Edukimi\",\"Universiteti i Prishtines (LL.B & LL.M), Universiteti Shtetëror i Sarajevës (Doktoraturë në Drejtësi)\"],[\"Rektor\",\"Kolegji AAB, Prishtinë 2012-2020\"],[\"Profesioni\",\"Poet, Profesor Universiteti, Studiues i Drejtësisë\"],[\"Fushat e Punës\",\"Poezi, Drejtësi, Arsim, Kulturë dhe Kriminologji\"],[\"I njohur për\",\"Letërsi në shërbim të paqes, mbrojtjes së të drejtave të njeriut, udhëheqjes kulturore dhe akademike\"],[\"I Dalluar\",\"Medalja Presidenciale e Meritës, Oficeri i Arteve dhe Letrave, Doktori i Letërsisë dhe shumë të tjera\"]]",
+    "value": "[[\"Vendlindja\",\"1970, Lipjan\"],[\"Arsimi\",\"Universiteti i Prishtines (LL.B & LL.M), Universiteti Shtetëror i Sarajevës (Doktoraturë në Drejtësi)\"],[\"Veprimtaria akademike\",\"Rektor, Kolegji AAB, Prishtinë 2012-2020\"],[\"Profesioni\",\"Poet, Profesor Universiteti, Studiues i Drejtësisë\"],[\"Fushat e Punës\",\"Poezi, Drejtësi, Arsim, Kulturë dhe Kriminologji\"],[\"Krijimtaria\",\"Letërsi në shërbim të paqes, mbrojtjes së të drejtave të njeriut, udhëheqjes kulturore dhe akademike\"],[\"Çmime dhe mirënjohje\",\"Medalja Presidenciale e Meritës, Oficeri i Arteve dhe Letrave, Doktori i Letërsisë dhe shumë të tjera\"]]"
+  }
+]

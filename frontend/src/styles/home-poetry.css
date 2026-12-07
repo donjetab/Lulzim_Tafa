@@ -1,0 +1,336 @@
+.midnight-poetry {
+  position: relative;
+  padding: clamp(4.5rem, 4.4vw, 5.25rem) 8vw clamp(5rem, 5.4vw, 6.4rem);
+}
+
+.midnight-poetry::before {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  content: '';
+  mask-image: linear-gradient(to bottom, transparent, #000 18%, #000 82%, transparent);
+  background:
+    radial-gradient(ellipse at 0% 24%, rgb(185 138 74 / 13%), transparent 57%),
+    radial-gradient(ellipse at 60% 70%, rgb(255 252 243 / 46%), transparent 68%);
+}
+
+.midnight-poetry-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.29fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(3rem, 4.7vw, 5.625rem);
+  max-width: 1480px;
+  margin-inline: auto;
+}
+
+.midnight-poetry-intro:only-child {
+  grid-column: 1 / -1;
+}
+
+.midnight-poetry-eyebrow {
+  margin: 0;
+  color: var(--gold-dark);
+  font: 500 0.7rem/1.5 var(--sans);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.midnight-poetry-intro h2 {
+  margin: 1.25rem 0 0;
+  color: var(--navy);
+  font: 600 clamp(2.35rem, 3.5vw, 4.06rem)/1.08 var(--display);
+  letter-spacing: -0.028em;
+}
+
+.midnight-poetry-summary {
+  max-width: 480px;
+  margin: 0 0 1.9rem;
+  color: var(--muted);
+  font: 400 1rem/1.85 var(--sans);
+}
+
+.midnight-poetry-summary::before {
+  display: block;
+  width: 3rem;
+  height: 1px;
+  margin-block: 1.6rem;
+  background: var(--gold);
+  content: '';
+}
+
+.midnight-poetry-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.55rem;
+  min-height: 48px;
+  padding: 0.8rem 1.55rem;
+  border: 1px solid var(--navy);
+  color: #f6eee1;
+  background: var(--navy);
+  font: 600 0.7rem/1.2 var(--sans);
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background 250ms ease, transform 250ms ease, box-shadow 250ms ease;
+}
+
+.midnight-poetry-button span {
+  color: #c8a66c;
+  font-size: 1.06rem;
+  transition: transform 250ms ease;
+}
+
+.midnight-poetry-button:hover {
+  background: #162b3b;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px rgb(7 17 29 / 12%);
+}
+
+.midnight-poetry-button:hover span {
+  transform: translate(3px, -3px);
+}
+
+.midnight-poem-card {
+  --poem-frame-inset: 15px;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  width: min(100%, 500px);
+  min-height: clamp(32rem, 33vw, 39.25rem);
+  margin-inline: auto;
+  overflow: hidden;
+  padding: 3.45rem clamp(1.8rem, 4vw, 3rem);
+  border: 1px solid rgb(185 138 74 / 45%);
+  border-radius: 2px;
+  background:
+    radial-gradient(ellipse at 100% 100%, #233947, transparent 68%),
+    linear-gradient(155deg, #101d2a, #0a1420 76%);
+  box-shadow: 0 25px 50px rgb(7 17 29 / 16%), 0 6px 12px rgb(7 17 29 / 8%);
+  text-decoration: none;
+  transition: transform 450ms cubic-bezier(.2, .8, .2, 1), box-shadow 450ms ease;
+}
+
+.midnight-poem-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 35px 60px rgb(7 17 29 / 19%), 0 8px 15px rgb(7 17 29 / 10%);
+}
+
+.midnight-poem-card:focus-visible,
+.midnight-poetry-button:focus-visible {
+  outline: 2px solid var(--gold-dark);
+  outline-offset: 4px;
+}
+
+.midnight-poem-card::before {
+  position: absolute;
+  inset: var(--poem-frame-inset);
+  border: 1px solid rgb(185 138 74 / 25%);
+  pointer-events: none;
+  content: '';
+}
+
+.midnight-poem-card::after {
+  position: absolute;
+  right: -8px;
+  bottom: -15px;
+  z-index: -1;
+  color: rgb(185 138 74 / 7%);
+  font: italic 600 11.6rem/1 var(--serif);
+  pointer-events: none;
+  content: 'LT' / '';
+}
+
+.midnight-poem-corner {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  border: solid var(--gold);
+  pointer-events: none;
+}
+
+.midnight-poem-corner.corner-tl {
+  inset: var(--poem-frame-inset) auto auto var(--poem-frame-inset);
+  border-width: 1px 0 0 1px;
+}
+
+.midnight-poem-corner.corner-tr {
+  inset: var(--poem-frame-inset) var(--poem-frame-inset) auto auto;
+  border-width: 1px 1px 0 0;
+}
+
+.midnight-poem-corner.corner-bl {
+  inset: auto auto var(--poem-frame-inset) var(--poem-frame-inset);
+  border-width: 0 0 1px 1px;
+}
+
+.midnight-poem-corner.corner-br {
+  inset: auto var(--poem-frame-inset) var(--poem-frame-inset) auto;
+  border-width: 0 1px 1px 0;
+}
+
+.midnight-poem-content {
+  min-width: 0;
+  text-align: center;
+}
+
+.midnight-poem-label {
+  margin: 0;
+  color: #c6a36b;
+  font: 500 0.62rem/1.5 var(--sans);
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+}
+
+.midnight-poem-ornament {
+  display: block;
+  margin: 1.1rem 0 0.75rem;
+  color: var(--gold);
+  font: 2.1rem/1 Georgia, serif;
+}
+
+.midnight-poem-content h3 {
+  margin: 0;
+  color: #fff5e5;
+  font: 700 clamp(1.75rem, 2.4vw, 2.38rem)/1.18 var(--serif);
+  overflow-wrap: anywhere;
+}
+
+.midnight-poem-content h3::after {
+  display: block;
+  width: 36px;
+  height: 1px;
+  margin: 1.35rem auto 1.65rem;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  content: '';
+}
+
+.midnight-poem-verses {
+  margin: 0;
+  color: #e8ddc8;
+  font: italic 500 clamp(1.2rem, 1.65vw, 1.32rem)/1.55 var(--serif);
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+
+.midnight-poem-author {
+  margin-top: 1.85rem;
+}
+
+@media (max-width: 1000px) {
+  .midnight-poetry {
+    padding: 5rem 6vw;
+  }
+
+  .midnight-poetry-layout {
+    gap: 2.8rem;
+  }
+
+  .midnight-poem-card {
+    min-height: 470px;
+    padding-block: 3.15rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .midnight-poetry {
+    padding: 4rem clamp(1.25rem, 6vw, 2rem) 5rem;
+  }
+
+  .midnight-poetry-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.8rem;
+  }
+
+  .midnight-poetry-intro h2 {
+    font-size: clamp(2.2rem, 8vw, 3rem);
+    text-wrap: initial;
+  }
+
+  .midnight-poetry-summary {
+    font-size: 0.94rem;
+  }
+
+  .midnight-poem-card {
+    --poem-frame-inset: 12px;
+    width: min(100%, 400px);
+    min-height: 460px;
+    padding: 3.1rem 1.65rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .midnight-poetry {
+    padding: 2.65rem 1.2rem 3.25rem;
+  }
+
+  .midnight-poetry-layout {
+    gap: 1.85rem;
+  }
+
+  .midnight-poetry-intro {
+    text-align: center;
+  }
+
+  .midnight-poetry-intro h2 {
+    max-width: 22ch;
+    margin: 0.75rem auto 0;
+    font-size: clamp(2.05rem, 8vw, 2.65rem);
+    text-wrap: balance;
+  }
+
+  .midnight-poetry-summary {
+    max-width: 38ch;
+    margin: 0 auto 1.2rem;
+    line-height: 1.55;
+  }
+
+  .midnight-poetry-summary::before {
+    margin: 0.95rem auto;
+  }
+
+  .midnight-poetry-button {
+    gap: 0.9rem;
+    min-height: 44px;
+    padding: 0.6rem 1.15rem;
+  }
+
+  .midnight-poem-card {
+    width: min(100%, 330px);
+    min-height: 310px;
+    padding: 2.05rem 1.5rem;
+  }
+
+  .midnight-poem-ornament {
+    margin: 0.6rem 0 0.3rem;
+    font-size: 1.65rem;
+  }
+
+  .midnight-poem-content h3::after {
+    margin: 0.8rem auto 0.9rem;
+  }
+
+  .midnight-poem-verses {
+    font-size: 1.2rem;
+    line-height: 1.38;
+  }
+
+  .midnight-poem-author {
+    margin-top: 1.15rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .midnight-poem-card,
+  .midnight-poetry-button,
+  .midnight-poetry-button span {
+    transition: none;
+  }
+
+  .midnight-poem-card:hover,
+  .midnight-poetry-button:hover,
+  .midnight-poetry-button:hover span {
+    transform: none;
+  }
+}
