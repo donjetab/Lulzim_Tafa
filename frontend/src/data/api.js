@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { requestContent as request, resolveUploadUrl } from './cmsTransport.js';
+import { isPreview, requestContent as request, resolveUploadUrl } from './cmsTransport.js';
 import { trackOpeningTask } from '../utils/openingReadiness.js';
 import { readSiteChrome, siteChromeKeys } from './siteChrome.js';
 import { readBiographyDetails } from './aboutBiography.js';
@@ -330,6 +330,29 @@ export const fallbackData = {
   mediaSpotlightLinks: [],
   videoPoetryItems: [],
 };
+
+const bookUpdateKey = 'public-books-updated';
+
+export function notifyBooksUpdated() {
+  try {
+    window.localStorage.setItem(bookUpdateKey, String(Date.now()));
+  } catch {
+    // A page reload still fetches the latest books.
+  }
+}
+
+export function useBooks(language) {
+  const [revision, setRevision] = useState(0);
+  useEffect(() => {
+    if (isPreview) return;
+    function refreshBooks(event) {
+      if (event.key === bookUpdateKey) setRevision((current) => current + 1);
+    }
+    window.addEventListener('storage', refreshBooks);
+    return () => window.removeEventListener('storage', refreshBooks);
+  }, []);
+  return useCmsData(() => cms.getBooks(language), fallbackData.books, [language, revision]);
+}
 
 export const cms = {
   getSiteTranslations: () => request('/api/site-translations'),

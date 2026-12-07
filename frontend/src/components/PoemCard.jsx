@@ -1,5 +1,6 @@
 ﻿import { Link } from './LocalizedLink.jsx';
 import { useLanguage } from '../i18n/LanguageContext.jsx';
+import { getPoemLanguageLabel } from '../i18n/poemLanguages.js';
 import '../styles/poetry-paper.css';
 
 const paperVariants = ['clip', 'plain', 'botanical', 'tape', 'fold', 'ruled', 'deckle'];
@@ -31,7 +32,7 @@ function BotanicalAccent() {
 }
 
 export default function PoemCard({ poem, onOpen }) {
-  const { t } = useLanguage();
+  const { language, t } = useLanguage();
   const lines = (poem.body || poem.excerpt || '').trim().split(/\r?\n/);
   const isTruncated = lines.length > 6;
   const excerpt = lines.slice(0, isTruncated ? 5 : 6).join('\n').trimEnd();
@@ -48,7 +49,7 @@ export default function PoemCard({ poem, onOpen }) {
       aria-label={`${readLabel} ${poem.title}`}
       style={{ '--paper-rotation': `${rotations[paperIndex]}deg` }}
     >
-      <p className="poetry-language">{poem.language}</p>
+      <p className="poetry-language">{getPoemLanguageLabel(poem.language, language)}</p>
       <h3>{poem.title}</h3>
       <p className="poetry-preview">{excerpt}{isTruncated && '\n…'}</p>
       <span className="poetry-read-link" aria-hidden="true">{readLabel} ↗</span>

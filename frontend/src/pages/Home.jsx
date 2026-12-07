@@ -4,7 +4,7 @@ import NewsCard from '../components/NewsCard.jsx';
 import HomeQuote from '../components/HomeQuote.jsx';
 import SectionHeading from '../components/SectionHeading.jsx';
 import ScrollFlourish from '../components/ScrollFlourish.jsx';
-import { cms, fallbackData, resolveMediaUrl, useCmsData } from '../data/api.js';
+import { cms, fallbackData, resolveMediaUrl, useBooks, useCmsData } from '../data/api.js';
 import { getBookMockupImage } from '../data/bookImages.js';
 import { useLanguage } from '../i18n/LanguageContext.jsx';
 import { trackOpeningTask } from '../utils/openingReadiness.js';
@@ -23,7 +23,7 @@ export default function Home() {
   const { language, t } = useLanguage();
   const quoteRef = useRef(null);
   const { data: siteSettings, isLoading: isLoadingSettings } = useCmsData(() => cms.getSiteSettings(language), fallbackData.siteSettings, [language]);
-  const { data: books } = useCmsData(() => cms.getBooks(language), fallbackData.books, [language]);
+  const { data: books } = useBooks(language);
   const { data: poems } = useCmsData(() => cms.getPoems(undefined, language), fallbackData.poems, [language]);
   const { data: newsArticles } = useCmsData(() => cms.getNews(language), fallbackData.newsArticles, [language]);
   const featuredBooks = homeFeaturedBookSlugs

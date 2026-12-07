@@ -4,6 +4,7 @@ import { Link } from '../components/LocalizedLink.jsx';
 import PoemCard from '../components/PoemCard.jsx';
 import { cms, fallbackData, resolveMediaUrl, useCmsData } from '../data/api.js';
 import { useLanguage } from '../i18n/LanguageContext.jsx';
+import { getPoemLanguageLabel } from '../i18n/poemLanguages.js';
 import { normalizePublicPath } from '../i18n/localizedRoutes.js';
 import {
   getListMemoryKey,
@@ -119,22 +120,20 @@ export default function Poetry() {
                   placeholder={t('poetry.searchPlaceholder')}
                 />
               </label>
+              <label className="poetry-language-filter">
+                <span>{t('language.label', siteLanguage === 'sq' ? 'Gjuha' : 'Language')}</span>
+                <select value={language} onChange={(event) => selectLanguage(event.target.value)}>
+                  <option value="All">{t('poetry.all')}</option>
+                  {poemLanguages.map((item) => (
+                    <option key={item} value={item}>{getPoemLanguageLabel(item, siteLanguage)}</option>
+                  ))}
+                </select>
+              </label>
               {titleQuery && (
                 <button className="poetry-search-clear" type="button" onClick={clearTitleQuery}>
                   {t('poetry.clearSearch')}
                 </button>
               )}
-            </div>
-
-            <div className="poetry-language-filter" aria-label="Filter poems by language">
-              <button className={language === 'All' ? 'active' : ''} type="button" aria-pressed={language === 'All'} onClick={() => selectLanguage('All')}>
-                {t('poetry.all')}
-              </button>
-              {poemLanguages.map((item) => (
-                <button key={item} className={language === item ? 'active' : ''} type="button" aria-pressed={language === item} onClick={() => selectLanguage(item)}>
-                  {item}
-                </button>
-              ))}
             </div>
 
             {visiblePoems.length > 0 ? (

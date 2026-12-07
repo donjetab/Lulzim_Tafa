@@ -1,9 +1,9 @@
-﻿import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import BookCard from '../components/BookCard.jsx';
 import PageHero from '../components/PageHero.jsx';
 import SectionHeading from '../components/SectionHeading.jsx';
 import ScrollFlourish from '../components/ScrollFlourish.jsx';
-import { cms, fallbackData, useCmsData } from '../data/api.js';
+import { useBooks } from '../data/api.js';
 import { getBookCoverImage } from '../data/bookImages.js';
 import { useLanguage } from '../i18n/LanguageContext.jsx';
 import '../styles/bookshelf.css';
@@ -35,9 +35,10 @@ function flightFrame(source, destination, lift = 0) {
 
 export default function Books() {
   const { language, t } = useLanguage();
-  const { data: books } = useCmsData(() => cms.getBooks(language), fallbackData.books, [language]);
+  const { data: books } = useBooks(language);
   const listedBooks = useMemo(() => sortBooksByYear(books), [books]);
   const [selection, setSelection] = useState(null);
+  const selectedBook = books.find(({ id }) => id === selection?.book.id) ?? selection?.book;
   const [coverOpen, setCoverOpen] = useState(false);
   const [readerReady, setReaderReady] = useState(false);
   const dialogRef = useRef(null);
@@ -209,19 +210,22 @@ export default function Books() {
             <button className="literary-close" type="button" ref={closeRef} onClick={closeBook} aria-label={t('books.closeBook')}>×</button>
             <div className="literary-reader" data-ready={readerReady} data-open={coverOpen}>
               <article className="literary-inside" inert={!readerReady || !coverOpen}>
-                {selection.book.year && <p className="eyebrow">{selection.book.year}</p>}
-                <h2 id="literary-book-title">{selection.book.title}</h2>
-                <p className="literary-publication">{selection.book.location || selection.book.category}</p>
-                <p>{selection.book.summary}</p>
+                {selectedBook.year && <p className="eyebrow">{selectedBook.year}</p>}
+                <h2 id="literary-book-title">{selectedBook.title}</h2>
+                <p className="literary-publication">{selectedBook.location || selectedBook.category}</p>
+                {selectedBook.summary && <p>{selectedBook.summary}</p>}
+                {selectedBook.description && selectedBook.description.trim() !== selectedBook.summary?.trim() && (
+                  <p>{selectedBook.description}</p>
+                )}
               </article>
               <div className="literary-cover" ref={coverRef} aria-hidden="true">
-                <div className="literary-cover-front">{renderCover(selection.book)}</div>
+                <div className="literary-cover-front">{renderCover(selectedBook)}</div>
                 <div className="literary-cover-back">LT</div>
               </div>
               <div className="literary-flight" ref={flightRef} aria-hidden="true">
                 <div className="literary-volume" ref={volumeRef}>
-                  <div className="literary-cover-front" ref={flightCoverRef}>{renderCover(selection.book)}</div>
-                  <div className="literary-volume-spine"><span>{selection.book.title}</span></div>
+                  <div className="literary-cover-front" ref={flightCoverRef}>{renderCover(selectedBook)}</div>
+                  <div className="literary-volume-spine"><span>{selectedBook.title}</span></div>
                 </div>
               </div>
             </div>

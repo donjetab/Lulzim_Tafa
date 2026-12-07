@@ -4448,14 +4448,16 @@ textarea {
 
 .poetry-toolbar {
   display: grid;
-  justify-items: center;
-  gap: 0.85rem;
-  margin: 0 auto clamp(1.6rem, 3vw, 2.25rem);
+  grid-template-columns: minmax(0, 1fr) minmax(10rem, 0.43fr);
+  align-items: end;
+  gap: 0.65rem 0.85rem;
+  width: min(100%, 650px);
+  margin: 0 auto clamp(2rem, 4vw, 3.4rem);
 }
 
 .poetry-search {
   position: relative;
-  width: min(100%, 650px);
+  min-width: 0;
 }
 
 .poetry-search span {
@@ -4503,12 +4505,14 @@ textarea {
   border-radius: 2px;
 }
 
-.poetry-search input:focus {
+.poetry-search input:focus-visible {
   outline: 2px solid rgba(185, 138, 74, 0.35);
   outline-offset: 3px;
 }
 
 .poetry-search-clear {
+  grid-column: 1 / -1;
+  justify-self: start;
   min-height: 34px;
   padding: 0 0.9rem;
   color: var(--gold-dark);
@@ -4530,34 +4534,71 @@ textarea {
 }
 
 .poetry-language-filter {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.35rem 0.6rem;
-  width: min(100%, 680px);
-  margin-inline: auto;
-  margin-bottom: clamp(2.1rem, 4vw, 3.4rem);
+  position: relative;
+  display: grid;
+  align-content: center;
+  min-width: 0;
+  min-height: 46px;
+  border: 1px solid rgb(140 98 49 / 38%);
+  border-radius: 6px;
+  background: linear-gradient(160deg, #fffaf0, #f2e6d1);
+  box-shadow: 0 2px 5px rgb(63 39 11 / 7%);
 }
 
-.poetry-language-filter button {
-  display: inline-grid;
-  place-items: center;
-  min-height: 36px;
-  padding: 0.35rem 0.75rem;
-  color: #76512b;
-  font: 500 0.8rem/1.3 var(--sans);
+.poetry-language-filter:hover {
+  border-color: var(--gold-dark);
+}
+
+.poetry-language-filter:focus-within {
+  outline: 2px solid var(--gold-dark);
+  outline-offset: 3px;
+}
+
+.poetry-language-filter span {
+  position: absolute;
+  top: 0.42rem;
+  left: 0.85rem;
+  color: var(--gold-dark);
+  font: 700 0.61rem/1.2 var(--sans);
+  text-transform: uppercase;
+  letter-spacing: 0.085em;
+  pointer-events: none;
+}
+
+.poetry-language-filter::after {
+  position: absolute;
+  top: 50%;
+  right: 0.95rem;
+  width: 0.42rem;
+  height: 0.42rem;
+  border-right: 2px solid var(--gold-dark);
+  border-bottom: 2px solid var(--gold-dark);
+  transform: translateY(-70%) rotate(45deg);
+  pointer-events: none;
+  content: '';
+}
+
+.poetry-language-filter select {
+  appearance: none;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 1.1rem 2.5rem 0.22rem 0.85rem;
+  border: 0;
+  border-radius: inherit;
   background: transparent;
-  border: 1px solid transparent;
-  border-radius: 2px;
+  color: var(--navy);
+  font: 600 1rem/1.25 var(--sans);
   cursor: pointer;
-  transition: color 180ms ease, background 180ms ease, border-color 180ms ease;
 }
 
-.poetry-language-filter button:hover,
-.poetry-language-filter button.active {
+.poetry-language-filter select:focus {
+  outline: none;
+}
+
+.poetry-language-filter option {
   color: var(--navy);
-  background: rgb(185 138 74 / 12%);
-  border-color: rgb(185 138 74 / 45%);
+  background: #fffaf0;
 }
 
 .poetry-empty-state {
@@ -6885,7 +6926,6 @@ textarea {
 }
 
 @media (max-width: 900px) {
-  .site-header,
   .hero,
   .about-hero,
   .about-life-section,
@@ -6895,29 +6935,6 @@ textarea {
   .split-section,
   .site-footer {
     grid-template-columns: 1fr;
-  }
-
-  .site-header {
-    display: grid;
-    grid-template-columns: auto minmax(0, 1fr) auto;
-    grid-template-areas: "brand nav lang";
-    align-items: center;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    min-height: 78px;
-    gap: clamp(0.55rem, 1.4vw, 1rem);
-    padding: 0.85rem clamp(1rem, 2.4vw, 1.6rem);
-  }
-
-
-  .brand {
-    grid-area: brand;
-  }
-
-  .brand img {
-    width: clamp(6.9rem, 14vw, 8.6rem);
-    max-height: 2.75rem;
   }
 
   .site-footer {
@@ -6931,45 +6948,6 @@ textarea {
 
   .footer-brand small {
     max-width: 34rem;
-  }
-
-  .main-nav {
-    grid-area: nav;
-    flex-wrap: nowrap;
-    justify-content: center;
-    gap: clamp(0.45rem, 1.15vw, 0.8rem);
-    min-width: 0;
-    font-size: clamp(0.54rem, 1.02vw, 0.62rem);
-    line-height: 1.1;
-    text-align: center;
-  }
-
-  .main-nav a {
-    flex: 0 0 auto;
-    padding: 0.46rem 0.08rem;
-    white-space: nowrap;
-  }
-
-  .language-toggle {
-    grid-area: lang;
-    min-height: 32px;
-    padding: 0.18rem;
-  }
-
-  .language-toggle span {
-    min-width: 2rem;
-    min-height: 1.45rem;
-    padding-inline: 0.36rem;
-    font-size: 0.58rem;
-  }
-
-  .nav-submenu {
-    left: 0;
-    transform: translate(0, 8px);
-  }
-
-  .nav-item-with-submenu.nav-submenu-open .nav-submenu {
-    transform: translate(0, 0);
   }
 
   .hero {
@@ -7265,7 +7243,7 @@ textarea {
 
 }
 
-@media (max-width: 700px) {
+@media (max-width: 1200px) {
 
   .site-header {
     display: flex;
@@ -7319,14 +7297,18 @@ textarea {
     overflow: hidden;
     gap: 0.32rem;
     font-size: 0.76rem;
+    visibility: hidden;
     opacity: 0;
     transform: translateY(-6px);
     transition: max-height 240ms ease, padding 220ms ease, opacity 160ms ease, transform 220ms ease;
   }
 
   .main-nav.is-open {
-    max-height: 760px;
+    max-height: min(760px, calc(100dvh - 80px));
     padding-top: 1rem;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    visibility: visible;
     opacity: 1;
     transform: translateY(0);
   }
@@ -7392,6 +7374,46 @@ textarea {
     font-size: 0.68rem;
   }
 
+}
+
+@media (min-width: 701px) and (max-width: 1200px) {
+  .site-header {
+    min-height: 76px;
+    padding: 0.9rem clamp(1.5rem, 4vw, 3rem);
+  }
+
+  .site-header .brand img {
+    width: clamp(9rem, 17vw, 12rem);
+    max-height: 3rem;
+  }
+
+  .site-header .mobile-nav-toggle {
+    width: 44px;
+    height: 44px;
+  }
+
+  .site-header .main-nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 0.5rem 0.75rem;
+  }
+
+  .site-header .main-nav.is-open::before {
+    grid-column: 1 / -1;
+  }
+
+  .site-header .main-nav a {
+    min-height: 44px;
+    padding-inline: 0.85rem;
+    border-radius: 6px;
+  }
+
+  .site-header .main-nav .nav-submenu a {
+    min-height: 40px;
+  }
+}
+
+@media (max-width: 700px) {
   .hero.home-hero {
     grid-template-columns: 1fr;
     min-height: 640px;
@@ -7589,43 +7611,6 @@ textarea {
     padding-top: clamp(5.2rem, 18vw, 7.2rem);
   }
 
-  .mobile-nav-toggle {
-    order: 3;
-    display: grid;
-    width: 38px;
-    height: 38px;
-  }
-
-  .main-nav {
-    order: 4;
-    display: grid;
-    flex-basis: 100%;
-    grid-template-columns: 1fr;
-    max-height: 0;
-    padding: 0;
-    overflow: hidden;
-    gap: 0.32rem;
-    font-size: 0.76rem;
-    opacity: 0;
-    transform: translateY(-6px);
-    transition: max-height 240ms ease, padding 220ms ease, opacity 160ms ease, transform 220ms ease;
-  }
-
-  .main-nav.is-open {
-    max-height: 760px;
-    padding-top: 1rem;
-    opacity: 1;
-    transform: translateY(0);
-  }
-
-  .main-nav.is-open::before {
-    display: block;
-    height: 1px;
-    margin-bottom: 0.55rem;
-    content: '';
-    background: linear-gradient(90deg, transparent, rgba(185, 138, 74, 0.52), transparent);
-  }
-
   .main-nav a {
     display: flex;
     align-items: center;
@@ -7782,7 +7767,7 @@ textarea {
   .home-hero::after {
     bottom: auto;
     height: 56vh;
-    background-position: 85% top;
+    background-position: 78% top;
     mask-image: linear-gradient(to bottom, #000 24%, rgb(0 0 0 / 74%) 43%, rgb(0 0 0 / 28%) 66%, transparent 90%);
   }
 
@@ -8010,23 +7995,23 @@ textarea {
   }
 
   .poetry-hero-copy h1 {
-    font-size: clamp(2.1rem, 7.4vw, 2.65rem);
+    font-size: clamp(2.5rem, 10.2vw, 3.15rem);
+  }
+
+  .poetry-hero-copy .gold-rule {
+    margin-block: 1rem;
   }
 
   .poetry-hero-copy p:not(.eyebrow) {
-    width: min(100%, 22rem);
-    max-width: none;
+    max-width: 36ch;
+    color: var(--muted);
+    font-size: 0.94rem;
+    line-height: 1.55;
+    text-wrap: pretty;
   }
 
-  .poetry-language-filter {
-    gap: 0.2rem 0.25rem;
-    width: min(100%, 25rem);
-    margin-inline: auto;
-  }
-
-  .poetry-language-filter button {
-    padding-inline: 0.6rem;
-    font-size: 0.8rem;
+  .poetry-toolbar {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .poetry-view-tabs a {

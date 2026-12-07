@@ -77,9 +77,6 @@ public class ContentTranslationsController(AppDbContext db) : ControllerBase
                 var book = await db.BookTranslations.FirstOrDefaultAsync(item => item.BookId == bookId && item.LanguageCode == language);
                 book ??= Add(new BookTranslation { BookId = bookId, LanguageCode = language });
                 Apply(request.Fields, ("title", value => book.Title = value), ("category", value => book.Category = value), ("location", value => book.Location = value), ("summary", value => book.Summary = value), ("description", value => book.Description = value));
-                var otherBook = await db.BookTranslations.FirstOrDefaultAsync(item => item.BookId == bookId && item.LanguageCode == OtherLanguage(language));
-                otherBook ??= Add(new BookTranslation { BookId = bookId, LanguageCode = OtherLanguage(language) });
-                ApplyMissing(request.Fields, ("title", () => otherBook.Title, value => otherBook.Title = value), ("category", () => otherBook.Category, value => otherBook.Category = value), ("location", () => otherBook.Location, value => otherBook.Location = value), ("summary", () => otherBook.Summary, value => otherBook.Summary = value), ("description", () => otherBook.Description, value => otherBook.Description = value));
                 break;
             case "news":
                 if (!int.TryParse(request.ParentId, out var newsId)) return BadRequest("Invalid news id.");

@@ -1,4 +1,5 @@
 import { API_BASE } from '../data/cmsTransport.js';
+import { notifyBooksUpdated } from '../data/api.js';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { languageOptions, translationGroups } from '../i18n/LanguageContext.jsx';
@@ -705,6 +706,17 @@ function applyAdminContentTranslations(collection, item, records, language) {
   }, {});
 
   return Object.keys(translatedFields).length ? { ...item, ...translatedFields } : item;
+}
+
+function buildRecordDraft(config, item, translationRecords, language) {
+  const draft = normalizeItem(config, item);
+  if (config.key === 'books') {
+    for (const field of adminContentTranslationFields.books) {
+      const record = translationRecords.get(contentTranslationKey('books', item.id, field, language));
+      draft[field] = record?.value ?? '';
+    }
+  }
+  return draft;
 }
 
 function getPreviewTranslation(draft, key) {
@@ -2844,7 +2856,7 @@ export default function Admin() {
       })) : nextItems);
       if (isModalOpen) {
         const translatedItem = nextItems.find((item) => item.id === draft.id);
-        recordBase.current = translatedItem ? normalizeItem(config, translatedItem) : config.empty;
+        recordBase.current = translatedItem ? buildRecordDraft(config, translatedItem, records, adminLanguage) : config.empty;
         setDraft({ ...recordBase.current, ...recordEdits.current.shared, ...recordEdits.current[adminLanguage] });
       }
 
@@ -3037,7 +3049,7 @@ export default function Admin() {
   }
 
   function openEditModal(item) {
-    recordBase.current = normalizeItem(activeConfig, item);
+    recordBase.current = buildRecordDraft(activeConfig, item, homeSettingRecords, adminLanguage);
     recordEdits.current = { shared: {}, en: {}, sq: {} };
     setDraft(recordBase.current);
     setIsSlugEdited(true);
@@ -3374,6 +3386,7 @@ export default function Admin() {
         }
       }
 
+      if (activeConfig.key === 'books') notifyBooksUpdated();
       setIsModalOpen(false);
       recordEdits.current = { shared: {}, en: {}, sq: {} };
       await refreshAfterMutation(activeConfig.key === 'news' ? 'Your news was saved successfully.' : 'Saved.');

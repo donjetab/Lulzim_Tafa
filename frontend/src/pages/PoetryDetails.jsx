@@ -3,6 +3,7 @@ import { useParams } from 'react-router-dom';
 import { Link } from '../components/LocalizedLink.jsx';
 import { cms, fallbackData, useCmsData } from '../data/api.js';
 import { useLanguage } from '../i18n/LanguageContext.jsx';
+import { getPoemLanguageLabel } from '../i18n/poemLanguages.js';
 import '../styles/poetry-reader.css';
 
 const readerLabels = {
@@ -48,7 +49,7 @@ export default function PoetryDetails() {
       ) : (
         <article className="manuscript-sheet" key={poem.slug} aria-labelledby="manuscript-title">
           <p className="manuscript-reader-label">
-            {labels.selected}{poem.language && ` · ${poem.language}`}
+            {labels.selected}{poem.language && ` · ${getPoemLanguageLabel(poem.language, language)}`}
           </p>
           <span className="manuscript-ornament" aria-hidden="true">❦</span>
           <h1 id="manuscript-title">{poem.title}</h1>
